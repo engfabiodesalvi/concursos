@@ -1468,6 +1468,82 @@ The main purpose of the text is to
 
 ---
 
+A alternativa correta é a **(E) encourage the cooperation of all employees so as to prevent dangers in the workplace.**
+
+---
+
+#### 1. Identificação da Área de Conhecimento
+
+- **Área:** Língua Inglesa (Conhecimentos Básicos – Concurso Transpetro / Banca Cesgranrio)
+- **Subáreas de Conhecimento:**
+- **Leitura e Compreensão de Textos (Reading Comprehension):**
+- Identificação da ideia principal (_main idea_ / _main purpose_) e do objetivo comunicativo do texto;
+- Reconhecimento do gênero textual (fala/palestra de conscientização sobre segurança no trabalho — _safety meeting_) e do público-alvo;
+- Síntese das informações centrais apresentadas ao longo dos parágrafos.
+
+- **Vocabulário e Conectores Lógicos:**
+- Expressões de finalidade (_so as to_, _in order to_) e léxico de saúde e segurança ocupacional (_workplace_, _hazards_, _team effort_, _cooperation_).
+
+---
+
+#### 2. Conceitos Fundamentais
+
+- **Ideia Principal vs. Detalhe Específico (_Main Purpose vs. Supporting Detail_):** A finalidade principal (_main purpose_) reflete a mensagem central que atravessa todo o texto, e não um exemplo isolado de um único parágrafo (como a menção à OSHA ou à compra de equipamentos).
+- **Gênero Textual e Tom Comunicativo:** O texto reproduz a fala de um supervisor em uma reunião de segurança (_"Today's meeting is really about you..."_, _"Supervisors, including myself..."_). O tom é exortativo e colaborativo, convocando todos os níveis hierárquicos (_management, supervisor, and all of you_) a trabalharem juntos para prevenir riscos e acidentes.
+- **Conectivo de Finalidade (_so as to_):** Significa **"a fim de / com o objetivo de"**, introduzindo o propósito da cooperação incentivada pelo falante.
+
+---
+
+#### 3. Quadro-Resumo da Questão
+
+| Elemento                | Descrição                                                                                                                                                     |
+| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Banca / Perfil**      | Fundação Cesgranrio (compreensão global e identificação do propósito comunicativo)                                                                            |
+| **Evidências no texto** | _"keeping our workplace safe takes input from everyone"_ (l. 16-17); _"this must be a real team effort and I'm counting on input from all of you"_ (l. 77-78) |
+| **Objetivo central**    | Incentivar a participação e a cooperação de todos no ambiente de trabalho para prevenir perigos e acidentes                                                   |
+| **Tipo de distrator**   | Generalizações absolutas (_all it takes_, _all job accidents_) e detalhes periféricos transformados em tema central                                           |
+| **Gabarito**            | **Letra (E)**                                                                                                                                                 |
+
+---
+
+#### 4. Pontos de Atenção para a Prova
+
+- **Desconfie de palavras absolutas nos distratores:** Termos como **"all it takes"** (tudo o que é preciso), **"never"** (nunca) ou **"all job accidents"** (todos os acidentes) costumam invalidar alternativas na Cesgranrio, pois o próprio texto afirma que nada elimina completamente o risco (_"nothing we do can completely eliminate the threat of an incident"_, l. 75-76).
+- **Não confunda um parágrafo com o texto inteiro:** A OSHA é mencionada apenas no 2º parágrafo; os instintos são citados como _parte_ do processo no tópico _Report Hazards_; e a compra de equipamentos é apenas um exemplo dado à alta gerência. Nenhum desses pontos resume o objetivo global do texto.
+- **Observe o início e o desfecho do texto:** Em discursos e artigos informativos, o propósito principal costuma ser anunciado na introdução e reforçado na conclusão (_Concluding Remarks_).
+
+---
+
+#### 5. Justificativa Detalhada
+
+Desde o início até as considerações finais, o orador (um supervisor em uma reunião de segurança) enfatiza que garantir um ambiente de trabalho seguro exige o engajamento coletivo.
+
+No terceiro parágrafo, o texto afirma explicitamente: _"keeping our workplace safe takes input from everyone. Management, supervisor, and all of you have to come together on this issue"_ (l. 16-18). Ao longo das seções seguintes, detalham-se responsabilidades práticas para os trabalhadores (reconhecer riscos, relatá-los, manter a organização/limpeza e compartilhar ideias de melhoria). Por fim, na conclusão (_Concluding Remarks_), o falante reforça: _"this must be a real team effort and I'm counting on input from all of you. Let's keep communicating and continue to improve safety."_ (l. 77-79).
+
+Portanto, o propósito principal do texto é **encorajar a cooperação de todos os empregados a fim de prevenir perigos no ambiente de trabalho**, exatamente como sintetizado na alternativa **(E)**.
+
+---
+
+#### 6. Análise das Alternativas
+
+- **(A) Incorreta.** O texto não culpa supervisores e gerentes por não saberem usar equipamentos; pelo contrário, atribui papéis complementares a cada grupo (a gerência aprova a compra, os supervisores garantem o treinamento e os trabalhadores operam com segurança).
+- **(B) Incorreta.** O texto diz que usar os instintos é _"a big part of recognizing hazards"_ (l. 46-47 — uma grande parte), e não _tudo o que é necessário_ (_all it takes_), além de destacar treinamento, comunicação e limpeza.
+- **(C) Incorreta.** A OSHA é apenas mencionada brevemente no 2º parágrafo (_"Some of you may be familiar with OSHA..."_) para mostrar que o verdadeiro motivo da segurança vai além do cumprimento de normas regulatórias.
+- **(D) Incorreta.** O texto contradiz diretamente a ideia de evitar _todos_ os acidentes (_"nothing we do can completely eliminate the threat of an incident"_, l. 75-76) e deixa claro que equipamentos seguros sozinhos não bastam sem treinamento e uso adequado.
+- **(E) Correta.** Sintetiza com precisão a mensagem central e o tom convocatório da reunião de segurança: estimular a colaboração de todos para prevenir riscos no local de trabalho.
+
+---
+
+#### 7. Dicas para a Prova (Padrão Cesgranrio)
+
+1. **Leia o primeiro parágrafo e a conclusão antes de julgar o _main purpose_:** A Cesgranrio estrutura suas questões de ideia principal com base na tese aberta no início e retomada no fechamento.
+2. **Elimine extremos semânticos:** Palavras como _all_, _only_, _never_, _completely_ nas alternativas geralmente distorcem o texto original, que tende a ser mais ponderado.
+3. **Traduza o verbo inicial das alternativas:** Em questões sobre _purpose_, observe o verbo que inicia cada opção (_blame_, _inform_, _present_, _argue_, _encourage_) — ele revela o tom e a intenção comunicativa do autor.
+
+---
+
+---
+
 <!-- resolver a questão no contexto do concurso transpetro com banca cesgranrio:
   - identificar a área de conhecimento da questão (classifique a área de conhecimento e as devidas sub-áreas de conhecimento, listando os itens constante em cada sub-area);
   - conceitos fundamentais;
@@ -1486,6 +1562,80 @@ The main purpose of the text is to
 (C) &nbsp; get breathless but cheerful’.  
 (D) &nbsp; get exhausted and speechless’.  
 (E) &nbsp; become discouraged and melancholic’.
+
+---
+
+A alternativa correta é a **(D) get exhausted and speechless’.**
+
+---
+
+#### 1. Identificação da Área de Conhecimento
+
+- **Área:** Língua Inglesa (Conhecimentos Básicos – Concurso Transpetro / Banca Cesgranrio)
+- **Subáreas de Conhecimento:**
+- **Semântica e Vocabulário Contextual:**
+- Expressões idiomáticas (_idioms_) e linguagem figurada;
+- Inferência de significado pelo contexto (_guessing meaning from context_);
+- Sinonímia e paráfrase semântica sem alteração de sentido.
+
+- **Leitura e Compreensão de Textos (Reading Comprehension):**
+- Interpretação do tom e da ênfase discursiva do falante no parágrafo introdutório.
+
+---
+
+#### 2. Conceitos Fundamentais
+
+- **Expressão Idiomática (_Idiom_):** Conjunto de palavras cujo sentido global não corresponde à soma literal de cada vocábulo isolado.
+- **Significado de _"until someone is blue in the face"_:** Expressão idiomática tradicional do inglês que significa falar, insistir ou argumentar **até ficar exausto, sem fôlego e sem ter mais o que dizer**, geralmente sem conseguir convencer ou obter resultado se o ouvinte não estiver disposto a colaborar. Em português, equivale a _"falar até cansar"_, _"falar até perder o fôlego"_ ou _"falar até gastar a voz"_.
+- **Metáfora Fisiológica:** A imagem remete à falta de ar (ficar roxo/azulado no rosto de tanto falar ou fazer esforço) combinada ao esgotamento físico e vocal diante da insistência repetitiva.
+
+---
+
+#### 3. Quadro-Resumo da Questão
+
+| Elemento                  | Descrição                                                                                                                            |
+| ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| **Banca / Perfil**        | Fundação Cesgranrio (compreensão de expressões idiomáticas e paráfrase contextual)                                                   |
+| **Expressão original**    | _"until I’m blue in the face"_ (linhas 1-3)                                                                                          |
+| **Contexto na frase**     | _"I can stand in front of you and talk about working safely (...) until I’m blue in the face. But until you understand the need..."_ |
+| **Paráfrase equivalente** | _until I get exhausted and speechless_ (até ficar exausto e sem palavras/voz)                                                        |
+| **Gabarito**              | **Letra (D)**                                                                                                                        |
+
+---
+
+#### 4. Pontos de Atenção para a Prova
+
+- **Evite a tradução literal da cor ("blue"):** Em inglês, a palavra _blue_ pode significar _"triste/melancólico"_ em expressões como _"feeling blue"_, o que serve de isca na alternativa **(E)** (_discouraged and melancholic_). No entanto, na expressão completa **"until I’m blue in the face"**, o sentido não é tristeza, mas sim **esgotamento físico e vocal por falar demais**.
+- **Observe o contraste com a frase seguinte:** Logo após a expressão, o falante usa _"But until you understand..."_ (Mas enquanto vocês não entenderem...), reforçando que falar exaustivamente não surte efeito sem a conscientização dos ouvintes.
+- **Atenção aos adjetivos compostos nas alternativas:** A Cesgranrio costuma combinar dois adjetivos (ex.: _breathless but cheerful_ vs. _exhausted and speechless_). Ambos precisam ser compatíveis com o contexto — em _(C)_, _breathless_ (sem fôlego) faz sentido parcial, mas _cheerful_ (alegre/animado) distorce o tom sério da frase.
+
+---
+
+#### 5. Justificativa Detalhada
+
+No trecho _"I can stand in front of you and talk about working safely and what procedures to follow until I’m blue in the face"_ (linhas 1-3), o supervisor enfatiza que pode ficar diante da equipe repetindo normas e procedimentos de segurança à exaustão, mas isso de nada adiantará enquanto os próprios trabalhadores não assumirem a responsabilidade pela própria segurança.
+
+A expressão idiomática **"(until one is) blue in the face"** expressa exatamente o limite da exaustão física e vocal — falar tanto a ponto de perder o fôlego, ficar esgotado e sem mais palavras (**get exhausted and speechless**). Assim, a substituição na alternativa **(D)** preserva integralmente o sentido enfático da sentença original.
+
+---
+
+#### 6. Análise das Alternativas
+
+- **(A) Incorreta.** _Dismiss you_ significa "dispensar vocês" ou "mandar vocês embora", ideia sem relação com o esforço contínuo de falar.
+- **(B) Incorreta.** _Lose your attention_ significa "perder a atenção de vocês", deslocando o foco para os ouvintes em vez do esgotamento do falante ao insistir no assunto.
+- **(C) Incorreta.** Embora _breathless_ (sem fôlego) se aproxime da ideia de falar muito, _cheerful_ (alegre, bem-humorado) contraria o tom sério e exaustivo da advertência.
+- **(D) Correta.** _Get exhausted and speechless_ ("ficar exausto e sem palavras/voz") traduz com exatidão o sentido idiomático de _"until I’m blue in the face"_.
+- **(E) Incorreta.** Explora uma falsa associação com _blue_ = triste (_melancholic_), que não se aplica à expressão _"blue in the face"_.
+
+---
+
+#### 7. Dicas para a Prova (Padrão Cesgranrio)
+
+1. **Analise a expressão idiomática em bloco, nunca palavra por palavra:** Separar _blue_ de _in the face_ leva à armadilha de associar _blue_ a tristeza (_melancholic_).
+2. **Elimine alternativas com "metade certa e metade errada":** Na opção (C), _breathless_ atrai o candidato desatento, mas _but cheerful_ invalida a resposta. Leia sempre até a última palavra da alternativa.
+3. **Use o conector adversativo seguinte ("But...") como pista:** O contraste _"Posso falar até [X], mas enquanto vocês não entenderem..."_ exige uma ideia de **insistência até o limite máximo do falante**.
+
+---
 
 ---
 
@@ -1510,6 +1660,92 @@ The fragment ‘all of you have to come together on this issue, or we’re in tr
 
 ---
 
+A alternativa correta é a **(B) call to action**.
+
+---
+
+#### 1. Identificação da Área de Conhecimento
+
+- **Área:** Língua Inglesa (Conhecimentos Básicos – Concurso Transpetro / Banca Cesgranrio)
+- **Subáreas de Conhecimento:**
+- **Leitura e Compreensão de Textos (Reading Comprehension):**
+- Identificação da função comunicativa e pragmática de enunciados (_speech acts_ / intenção discursiva);
+- Análise de tom, registro e propósito persuasivo em comunicações corporativas de segurança.
+
+- **Semântica e Estruturas Modais:**
+- Expressão de necessidade e urgência (_have to_);
+- Phrasal verb _come together_ (unir-se, agir em conjunto) e expressão idiomática _be in trouble_ (estar em apuros/problemas).
+
+---
+
+#### 2. Conceitos Fundamentais
+
+- **Função Pragmática / Ato de Fala (_Speech Act_):** Avalia o que o falante _faz_ ao dizer determinada frase no contexto (convocar, alertar, humorizar, ameaçar, etc.).
+- **Chamada para a Ação (_Call to Action_):** Enunciado persuasivo e mobilizador que convoca os ouvintes a assumirem uma postura ativa e imediata diante de uma necessidade coletiva, apontando as consequências negativas da omissão (_"or we're in trouble"_).
+- **Semântica dos Elementos do Trecho:**
+- **have to:** expressa necessidade forte ou obrigação prática compartilhada;
+- **come together:** unir esforços, colaborar;
+- **or we're in trouble:** alerta de consequência negativa (acidentes/ferimentos, como explicado logo adiante nas linhas 24-26), sem caráter de agressão pessoal.
+
+---
+
+#### 3. Quadro-Resumo da Questão
+
+| Elemento                  | Descrição                                                                               |
+| ------------------------- | --------------------------------------------------------------------------------------- |
+| **Banca / Perfil**        | Fundação Cesgranrio (interpretação pragmática e função discursiva de trecho específico) |
+| **Trecho analisado**      | _"all of you have to come together on this issue, or we’re in trouble."_ (linhas 18-19) |
+| **Tradução contextual**   | _"todos vocês precisam se unir nessa questão, ou estaremos em apuros."_                 |
+| **Intenção comunicativa** | Mobilizar a equipe para agir em conjunto na prevenção de acidentes (**call to action**) |
+| **Gabarito**              | **Letra (B)**                                                                           |
+
+---
+
+#### 4. Pontos de Atenção para a Prova
+
+- **Não confunda alerta de risco com "ameaça violenta" (_violent threat_):** A expressão _"or we're in trouble"_ (ou teremos problemas / estaremos em apuros) refere-se às consequências práticas da falta de cooperação — isto é, acidentes e pessoas machucadas (_"accidents are going to happen and people are going to get hurt"_, l. 25-26) — e não a violência física por parte do supervisor.
+- **Observe o pronome inclusivo "we're" (nós estaremos):** O supervisor inclui a si mesmo no grupo (_we_), mostrando parceria e responsabilidade compartilhada, o que reforça a ideia de convocação coletiva (_call to action_) e afasta imposição autoritária ou ameaça hostil.
+- **Atenção aos adjetivos qualificadores nas alternativas:** Palavras como _funny_ (engraçada), _violent_ (violenta), _ineffective_ (ineficaz) e _welcome_ (bem-vinda) distorcem o tom sério e mobilizador do discurso.
+
+---
+
+#### 5. Justificativa Detalhada
+
+No terceiro parágrafo (linhas 16-26), o supervisor argumenta que manter o local de trabalho seguro depende da participação de todos os níveis: alta gerência, supervisores e trabalhadores. Ao afirmar _"all of you have to come together on this issue, or we’re in trouble"_ (linhas 18-19), ele convoca diretamente os funcionários a unirem esforços e agirem de forma colaborativa, alertando que, sem essa união, toda a equipe enfrentará consequências graves (acidentes).
+
+Discursivamente, essa exortação direta à ação conjunta diante de uma urgência caracteriza uma **chamada para a ação (_call to action_)**, conforme indicado na alternativa **(B)**.
+
+---
+
+#### 6. Análise das Alternativas
+
+- **(A) Incorreta.** _Funny joke_ ("piada engraçada") contradiz completamente a seriedade do tema (prevenção de acidentes e lesões no trabalho).
+- **(B) Correta.** _Call to action_ ("chamada para a ação / convocação para agir") descreve com precisão a intenção mobilizadora da fala do supervisor ao pedir união imediata da equipe.
+- **(C) Incorreta.** _Violent threat_ ("ameaça violenta") exagera e distorce o alerta _"or we're in trouble"_, que trata de riscos operacionais e acidentes, sem qualquer conotação de violência.
+- **(D) Incorreta.** _Ineffective request_ ("pedido ineficaz") atribui um juízo negativo de fracasso ao apelo do supervisor, o que não tem respaldo no texto.
+- **(E) Incorreta.** _Welcome imposition_ ("imposição bem-vinda") combina duas ideias incompatíveis com o trecho: o falante busca engajamento voluntário e consciente (como visto no 1º parágrafo), não uma imposição autoritária.
+
+---
+
+#### 7. Dicas para a Prova (Padrão Cesgranrio)
+
+1. **Identifique o tom do falante no parágrafo inteiro:** Quando a Cesgranrio pergunta como um fragmento é compreendido (_"is understood as..."_), leia as frases imediatamente anteriores e posteriores para captar a intenção real do autor.
+2. **Descarte alternativas com adjetivos exagerados ou incompatíveis com o gênero:** Em textos corporativos de segurança do trabalho, termos como _funny joke_ ou _violent threat_ são distratores clássicos por fugirem ao registro profissional.
+3. **Conheça expressões de análise discursiva em inglês:** Termos como _call to action_ (chamada para ação), _warning_ (advertência), _piece of advice_ (conselho) e _statement of fact_ (constatação de fato) aparecem com frequência nos enunciados da banca.
+
+---
+
+---
+
+<!-- resolver a questão no contexto do concurso transpetro com banca cesgranrio:
+  - identificar a área de conhecimento da questão (classifique a área de conhecimento e as devidas sub-áreas de conhecimento, listando os itens constante em cada sub-area);
+  - conceitos fundamentais;
+  - quadro-resumo;
+  - pontos de atenção para a prova;
+  - apresentar uma justificativa detalhada;
+  - análise das alternativas;
+  - dicas para a prova; -->
+
 ### 14
 
 The expressions “Complying with” and “follow through” in the fragments “Complying with OSHA regulations isn’t always easy,” (lines 10-11) and “Then it’s up to you to follow through the task and use the equipment as you were trained.” (lines 23-24) may, respectively, be substituted, without change in meaning, by
@@ -1521,6 +1757,90 @@ The expressions “Complying with” and “follow through” in the fragments �
 (E) &nbsp; obeying; conclude
 
 ---
+
+A alternativa correta é a **(E) obeying; conclude**.
+
+---
+
+#### 1. Identificação da Área de Conhecimento
+
+- **Área:** Língua Inglesa (Conhecimentos Básicos – Concurso Transpetro / Banca Cesgranrio)
+- **Subáreas de Conhecimento:**
+- **Semântica e Vocabulário Contextual:**
+- Verbos preposicionados (_prepositional verbs_) e verbos frasais (_phrasal verbs_);
+- Sinonímia e substituição lexical sem alteração de sentido (_without change in meaning_);
+- Vocabulário técnico-corporativo de segurança do trabalho e cumprimento de normas (_regulations_, _task_).
+
+- **Morfossintaxe:**
+- Paralelismo morfológico na substituição de formas verbais (gerúndio _-ing_ substituído por gerúndio _-ing_: _Complying with_ -> _obeying_; infinitivo após _to_ substituído por infinitivo: _follow through_ -> _conclude_).
+
+---
+
+#### 2. Conceitos Fundamentais
+
+- **Comply with (verbo preposicionado):** Significa _cumprir, obedecer, acatar, agir em conformidade com_ regras, leis ou regulamentos (_regulations_). No texto, aparece flexionado no gerúndio (**Complying with**) exercendo função de sujeito da oração (_"Complying with OSHA regulations isn't always easy"_).
+- **Follow through (phrasal verb):** Significa _levar adiante até o fim, concluir, completar_ uma tarefa ou ação iniciada (_"follow through the task"_). No contexto operacional, indica executar o procedimento integralmente conforme o treinamento recebido.
+- **Paralelismo Gramatical na Substituição:** Em questões da Cesgranrio que pedem substituição _"without change in meaning"_, a alternativa correta respeita tanto o sentido quanto a forma gramatical exigida pela estrutura sintática original (gerúndio para a primeira lacuna e infinitivo sem _to_ para a segunda).
+
+---
+
+#### 3. Quadro-Resumo da Questão
+
+| Expressão Original         | Contexto no Texto                      | Significado Contextual                        | Substituto Equivalente |
+| -------------------------- | -------------------------------------- | --------------------------------------------- | ---------------------- |
+| **Complying with** (l. 10) | _"Complying with OSHA regulations..."_ | Cumprir / obedecer às regulamentações da OSHA | **obeying**            |
+| **follow through** (l. 23) | _"...to follow through the task..."_   | Concluir / levar até o fim a tarefa           | **conclude**           |
+
+- **Gabarito:** **Letra (E)**
+
+---
+
+#### 4. Pontos de Atenção para a Prova
+
+- **Cuidado com os antônimos nos distratores:** Bancas como a Cesgranrio inserem oposição direta para testar se o candidato conhece o vocábulo. Por exemplo, _refusing_ (recusar) e _resisting_ (resistir) são antônimos de _complying with_; já _quit_ (desistir/abandonar) e _leave_ (deixar) são antônimos de _follow through_.
+- **Atenção aos pares "metade certa, metade errada":** Na alternativa (A), _accepting_ (aceitar) até se aproxima parcialmente de acatar normas, mas _quit_ (abandonar) inverte o sentido de _follow through_. Na (B), _respecting_ (respeitar) faz sentido para regulamentos, mas _leave_ (deixar) contradiz concluir a tarefa.
+- **Não confunda _follow_ (seguir) com _follow through_ (levar até a conclusão):** A partícula _through_ acrescenta a ideia de atravessar todo o processo até o término (_conclude_ / _complete_).
+
+---
+
+#### 5. Justificativa Detalhada
+
+No primeiro fragmento — _"Complying with OSHA regulations isn’t always easy"_ (linhas 10-11) —, o verbo _comply with_ refere-se à obrigação de **obedecer / cumprir** as normas estabelecidas pela agência de segurança (OSHA), correspondendo perfeitamente a **obeying**.
+
+No segundo fragmento — _"Then it’s up to you to follow through the task and use the equipment as you were trained"_ (linhas 23-24) —, o _phrasal verb_ _follow through_ indica a responsabilidade do trabalhador de **executar até o fim / concluir** a tarefa seguindo o treinamento recebido, correspondendo a **conclude**.
+
+Portanto, a sequência **obeying; conclude** na alternativa **(E)** mantém integralmente o sentido original e a estrutura gramatical de ambos os trechos.
+
+---
+
+#### 6. Análise das Alternativas
+
+- **(A) Incorreta.** _Accepting_ (aceitando) tem sentido próximo ao de acatar regras, mas _quit_ (desistir/abandonar) significa o oposto de _follow through_ (levar até o fim).
+- **(B) Incorreta.** _Respecting_ (respeitando) adequa-se a _regulations_, porém _leave_ (deixar/abandonar) contraria a ideia de concluir a tarefa.
+- **(C) Incorreta.** Embora _complete_ (completar) seja sinônimo adequado para _follow through_, _refusing_ (recusando) é o antônimo de _complying with_.
+- **(D) Incorreta.** _Resisting_ (resistindo) opõe-se a _complying with_, e _pursue_ (perseguir/buscar) não expressa com precisão o sentido de concluir integralmente a tarefa (_follow through_).
+- **(E) Correta.** _Obeying_ (obedecendo) traduz com exatidão _complying with_, e _conclude_ (concluir) equivale perfeitamente a _follow through_ no contexto de realização da tarefa.
+
+---
+
+#### 7. Dicas para a Prova (Padrão Cesgranrio)
+
+1. **Resolva uma expressão de cada vez para eliminar distratores rapidamente:** Ao saber que _complying with_ significa "obedecer/cumprir", você já elimina (C) (_refusing_) e (D) (_resisting_). Ao saber que _follow through_ significa "concluir", elimina (A) (_quit_) e (B) (_leave_), chegando à **(E)** com segurança.
+2. **Memorize verbos de conformidade muito cobrados em provas técnicas (Petrobras/Transpetro):** _Comply with_, _abide by_, _adhere to_ e _obey_ formam um grupo semântico recorrente em textos sobre normas de segurança e procedimentos operacionais.
+3. **Observe as preposições/partículas dos _phrasal verbs_:** Em inglês, a partícula _through_ frequentemente indica completude ou realização integral de um processo (_go through_, _follow through_, _see through_).
+
+---
+
+---
+
+<!-- resolver a questão no contexto do concurso transpetro com banca cesgranrio:
+  - identificar a área de conhecimento da questão (classifique a área de conhecimento e as devidas sub-áreas de conhecimento, listando os itens constante em cada sub-area);
+  - conceitos fundamentais;
+  - quadro-resumo;
+  - pontos de atenção para a prova;
+  - apresentar uma justificativa detalhada;
+  - análise das alternativas;
+  - dicas para a prova; -->
 
 ### 15
 
@@ -1534,6 +1854,90 @@ The pronoun “those” in the sentence “Our hopes are that you won’t find t
 
 ---
 
+A alternativa correta é a **(C) extreme hazards (line 31)**.
+
+---
+
+#### 1. Identificação da Área de Conhecimento
+
+- **Área:** Língua Inglesa (Conhecimentos Básicos – Concurso Transpetro / Banca Cesgranrio)
+- **Subáreas de Conhecimento:**
+- **Coesão Textual e Referenciação (Reference):**
+- Coesão referencial anafórica (retomada de termo expresso anteriormente no texto);
+- Pronomes demonstrativos (_this_, _that_, _these_, _those_) em função pronominal/substantiva.
+
+- **Leitura e Compreensão de Textos (Reading Comprehension):**
+- Encadeamento lógico entre sentenças consecutivas;
+- Concordância semântica e numérica entre o pronome retomador e o referente.
+
+---
+
+#### 2. Conceitos Fundamentais
+
+- **Referenciação Anafórica:** Mecanismo de coesão pelo qual um pronome retoma uma palavra ou expressão já mencionada anteriormente no discurso, evitando repetições desnecessárias.
+- **Pronome Demonstrativo "those":** Forma plural de _that_. Quando usado sem substantivo logo após (função pronominal), retoma um sintagma nominal no **plural** mencionado previamente, mantendo distância discursiva ou objetividade referencial (_"too many of those"_ = _"muitos desses / muitos deles"_).
+- **Critério de Proximidade e Sentido Lógico:** Para identificar o referente exato de um pronome demonstrativo, verifica-se o sintagma nominal plural imediatamente anterior que preserva a coerência semântica ao substituir o pronome na oração.
+
+---
+
+#### 3. Quadro-Resumo da Questão
+
+| Elemento                  | Descrição                                                                                                                  |
+| ------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| **Banca / Perfil**        | Fundação Cesgranrio (questão clássica de referenciação pronominal)                                                         |
+| **Trecho-base**           | _"Extreme hazards are often obvious. Our hopes are that you won’t find too many of **those** around here."_ (linhas 31-33) |
+| **Tipo de coesão**        | Anafórica (retoma elemento anterior no texto)                                                                              |
+| **Referente exato**       | **extreme hazards** (linha 31)                                                                                             |
+| **Teste de substituição** | _"Our hopes are that you won’t find too many **extreme hazards** around here."_                                            |
+| **Gabarito**              | **Letra (C)**                                                                                                              |
+
+---
+
+#### 4. Pontos de Atenção para a Prova
+
+- **Verifique a ordem cronológica no texto:** A alternativa **(E)** (_more subtle hazards_, linha 34) aparece **depois** de _those_ (linhas 32-33), no parágrafo seguinte. Como _those_ aqui atua de forma anafórica (retomando o que acabou de ser dito), ele não pode se referir a algo ainda não introduzido.
+- **Distinga o referente geral do referente específico:** Embora _safety and health hazards_ (linha 29) também esteja no plural, a sentença imediatamente anterior a _those_ introduz uma categoria específica — **Extreme hazards** (linha 31) —, e o falante expressa a esperança de que os trabalhadores não encontrem muitos desses perigos extremos por ali (contrastando logo em seguida com os perigos sutis, que de fato existem no ambiente).
+- **Concorde em número:** O pronome _those_ exige obrigatoriamente um referente no **plural**.
+
+---
+
+#### 5. Justificativa Detalhada
+
+Na seção _Responsibility Number One - Recognize Hazards_, o falante explica que existem diferentes níveis de risco. Na linha 31, afirma: _"Extreme hazards are often obvious."_ (Perigos extremos são frequentemente óbvios). Logo na frase seguinte (linhas 32-33), complementa: _"Our hopes are that you won’t find too many of **those** around here."_ (Nossa esperança é que vocês não encontrem muitos **desses** por aqui).
+
+O pronome demonstrativo **those** retoma diretamente o sujeito da oração imediatamente anterior: **extreme hazards** (linha 31). O contraste com o parágrafo seguinte confirma essa leitura: embora o supervisor espere que não haja muitos _extreme hazards_, ele reconhece que existem _more subtle hazards_ (perigos mais sutis, linha 34) no local de trabalho.
+
+---
+
+#### 6. Análise das Alternativas
+
+- **(A) Incorreta.** _Safety responsibilities_ (linha 28) está muito distante e não faz sentido lógico dizer que a empresa espera que os funcionários não encontrem muitas "responsabilidades de segurança".
+- **(B) Incorreta.** _Safety and health hazards_ (linha 29) é o conceito amplo apresentado duas frases antes; o texto especifica na linha 31 os **extreme hazards**, que são o alvo imediato do pronome _those_.
+- **(C) Correta.** _Extreme hazards_ (linha 31) é o sintagma plural da sentença imediatamente anterior, retomado por _those_ com total coerência semântica e gramatical.
+- **(D) Incorreta.** _Our hopes_ (linha 32) é o sujeito da própria oração em que _those_ ocorre (_"Our hopes are that you won't find too many of those..."_), tornando impossível a autorreferência.
+- **(E) Incorreta.** _More subtle hazards_ (linha 34) surge apenas no parágrafo seguinte, introduzido por _"However"_ para contrastar com os riscos extremos.
+
+---
+
+#### 7. Dicas para a Prova (Padrão Cesgranrio)
+
+1. **Faça o teste da substituição direta:** Troque o pronome pela expressão candidata na frase original (_"...you won't find too many **extreme hazards** around here"_) e leia o período anterior junto para confirmar a fluidez lógica.
+2. **Olhe sempre para a frase imediatamente anterior primeiro:** Em mais de 80% das questões de referenciação da Cesgranrio, o referente de _it_, _they_, _this_, _these_, _that_ ou _those_ está na oração ou sentença logo acima.
+3. **Use o número das linhas como filtro:** Se o pronome está na linha 33, desconfie imediatamente de opções localizadas em linhas posteriores (como a linha 34), a menos que se trate de catáfora explícita (ex.: _"this is what I mean:"_).
+
+---
+
+---
+
+<!-- resolver a questão no contexto do concurso transpetro com banca cesgranrio:
+  - identificar a área de conhecimento da questão (classifique a área de conhecimento e as devidas sub-áreas de conhecimento, listando os itens constante em cada sub-area);
+  - conceitos fundamentais;
+  - quadro-resumo;
+  - pontos de atenção para a prova;
+  - apresentar uma justificativa detalhada;
+  - análise das alternativas;
+  - dicas para a prova; -->
+
 ### 16
 
 According to the text, employees have several safety responsibilities at work, **EXCEPT**
@@ -1545,6 +1949,93 @@ According to the text, employees have several safety responsibilities at work, *
 (E) &nbsp; correcting dangers or reporting on them to have them solved.
 
 ---
+
+A alternativa correta é a **(D) eliminating the use of all flammable materials.**
+
+---
+
+#### 1. Identificação da Área de Conhecimento
+
+- **Área:** Língua Inglesa (Conhecimentos Básicos – Concurso Transpetro / Banca Cesgranrio)
+- **Subáreas de Conhecimento:**
+- **Leitura e Compreensão de Textos (Reading Comprehension):**
+- Localização de informações explícitas (_scanning_);
+- Identificação de informação falsa, extrapolada ou contraditória em relação ao texto-base (questão de exceção — **EXCEPT**);
+- Paráfrase de instruções e deveres operacionais.
+
+- **Vocabulário Técnico e Semântica:**
+- Léxico de prevenção de acidentes e organização do ambiente de trabalho (_hazards_, _instincts_, _obstructed_, _flammable materials_, _disposed of properly_).
+
+---
+
+#### 2. Conceitos Fundamentais
+
+- **Questões de Exceção (_EXCEPT_):** O enunciado pede a única alternativa que **não** está de acordo com o texto (seja por contrariá-lo ou por extrapolar o que foi dito). Quatro opções apresentam paráfrases verdadeiras de trechos do texto; apenas uma traz distorção.
+- **Descarte Adequado vs. Eliminação Total (_Disposing of properly vs. Eliminating the use_):** Nas linhas 67–68, o texto orienta sobre materiais inflamáveis (_"Flammable materials are another thing to be aware of. Make sure they are disposed of properly."_), exigindo que sejam **descartados adequadamente**, e não que seu uso seja totalmente eliminado no trabalho.
+- **Generalização Absoluta como Distrator/Resposta:** O advérbio/quantificador **all** (_all flammable materials_) combinado ao verbo **eliminating** cria uma exigência extrema inexistente no texto.
+
+---
+
+#### 3. Quadro-Resumo da Questão
+
+| Alternativa | Afirmação                                            | Evidência no Texto                                                                                            | Status                            |
+| ----------- | ---------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | --------------------------------- |
+| **(A)**     | Entender o que constitui um perigo                   | _"you must first understand what constitutes a hazard."_ (l. 30-31)                                           | Verdadeira (consta no texto)      |
+| **(B)**     | Usar os instintos para ajudar a prevenir riscos      | _"A big part of recognizing hazards is using your instincts."_ (l. 46-47)                                     | Verdadeira (consta no texto)      |
+| **(C)**     | Evitar espaços obstruídos na área de trabalho        | _"ensure that aisles, hallways, and stairways in your work area are not obstructed."_ (l. 59-60)              | Verdadeira (consta no texto)      |
+| **(D)**     | Eliminar o uso de todos os materiais inflamáveis     | _"Flammable materials are another thing to be aware of. Make sure they are disposed of properly."_ (l. 67-68) | **Falsa / Extrapolada (Exceção)** |
+| **(E)**     | Corrigir perigos ou relatá-los para serem resolvidos | _"you have to correct them or report them to someone who can."_ (l. 49-51)                                    | Verdadeira (consta no texto)      |
+
+- **Gabarito:** **Letra (D)**
+
+---
+
+#### 4. Pontos de Atenção para a Prova
+
+- **Circule a palavra "EXCEPT" no enunciado:** Em questões negativas ou de exceção, quatro alternativas estão corretas segundo o texto. O candidato que não percebe o **EXCEPT** acaba marcando a primeira opção verdadeira que lê (como a letra A).
+- **Atenção ao falso cognato/vocábulo específico _dispose of_:** O verbo frasal **dispose of** significa **descartar / jogar fora / dar destinação adequada**, e não "dispor de" ou "abolir o uso".
+- **Desconfie de termos totalizantes (_all_):** A presença de _all flammable materials_ junto a _eliminating_ transforma uma regra de descarte seguro em uma proibição absoluta não mencionada pelo autor.
+
+---
+
+#### 5. Justificativa Detalhada
+
+O texto apresenta diversas responsabilidades dos trabalhadores divididas em seções (_Recognize Hazards_, _Report Hazards_ e _Additional Employee Responsibilities_).
+
+Ao tratar de materiais inflamáveis na seção _Additional Employee Responsibilities_ (linhas 67–68), o autor afirma: _"Flammable materials are another thing to be aware of. Make sure they are disposed of properly."_ — ou seja, os funcionários devem ficar atentos a materiais inflamáveis e garantir que sejam **descartados corretamente**.
+
+Em nenhum momento o texto determina que os empregados eliminem o uso de todos os materiais inflamáveis (_eliminating the use of all flammable materials_), tornando a alternativa **(D)** a única exceção ao conteúdo do texto.
+
+---
+
+#### 6. Análise das Alternativas
+
+- **(A) Incorreta (está no texto).** Reproduz quase literalmente as linhas 30–31: _"you must first understand what constitutes a hazard."_
+- **(B) Incorreta (está no texto).** Corresponde às linhas 46–47: _"A big part of recognizing hazards is using your instincts."_
+- **(C) Incorreta (está no texto).** Parafraseia as linhas 59–60: _"ensure that aisles, hallways, and stairways in your work area are not obstructed."_
+- **(D) Correta (é a exceção).** Contraria/extrapola as linhas 67–68, que pedem o **descarte adequado** (_disposed of properly_) dos materiais inflamáveis, e não a eliminação total de seu uso.
+- **(E) Incorreta (está no texto).** Corresponde às linhas 49–51: _"you have to correct them or report them to someone who can."_
+
+---
+
+#### 7. Dicas para a Prova (Padrão Cesgranrio)
+
+1. **Faça _scanning_ por palavras-chave de cada alternativa:** Localize rapidamente no texto termos como _constitutes_ (l. 31), _instincts_ (l. 47), _obstructed_ (l. 60), _flammable_ (l. 67) e _correct / report_ (l. 50) para conferir afirmação por afirmação.
+2. **Marque "V" (Verdadeiro) e "F" (Falso) ao lado de cada letra:** Em questões com **EXCEPT**, escrever `V` nas quatro opções respaldadas pelo texto evita que você se perca na hora de passar para o cartão-resposta.
+3. **Domine vocabulário operacional de SMS (Segurança, Meio Ambiente e Saúde):** Expressões como _dispose of_ (descartar), _flammable_ (inflamável), _spills_ (derramamentos) e _obstructed_ (obstruído) são recorrentes nas provas da Transpetro/Petrobras.
+
+---
+
+---
+
+<!-- resolver a questão no contexto do concurso transpetro com banca cesgranrio:
+  - identificar a área de conhecimento da questão (classifique a área de conhecimento e as devidas sub-áreas de conhecimento, listando os itens constante em cada sub-area);
+  - conceitos fundamentais;
+  - quadro-resumo;
+  - pontos de atenção para a prova;
+  - apresentar uma justificativa detalhada;
+  - análise das alternativas;
+  - dicas para a prova; -->
 
 ### 17
 
@@ -1558,6 +2049,94 @@ The modal auxiliary in **boldface** conveys the idea of obligation in the fragme
 
 ---
 
+A alternativa correta é a **(D) “you must first understand what constitutes a hazard.” (lines 30-31)**.
+
+---
+
+#### 1. Identificação da Área de Conhecimento
+
+- **Área:** Língua Inglesa (Conhecimentos Básicos – Concurso Transpetro / Banca Cesgranrio)
+- **Subáreas de Conhecimento:**
+- **Morfossintaxe e Verbos Modais (_Modal Auxiliaries_):**
+- Semântica e função pragmática dos auxiliares modais (**may**, **can**, **will**, **must**, **could**);
+- Expressão de obrigação/necessidade (**must**) em contraste com possibilidade, capacidade, intenção/futuro e probabilidade/hipótese.
+
+- **Leitura e Compreensão de Textos (Reading Comprehension):**
+- Interpretação de instruções, exigências e deveres no discurso de segurança ocupacional.
+
+---
+
+#### 2. Conceitos Fundamentais
+
+- **Verbos Modais (_Modal Verbs_):** Auxiliares que não se flexionam em pessoa ou número (sem _-s_ na 3ª pessoa do singular), vêm seguidos de verbo principal no infinitivo sem _to_ e expressam atitudes ou nuances semânticas do falante (obrigação, permissão, possibilidade, habilidade, previsão, intenção).
+- **Modal de Obrigação / Necessidade Forte (_Must_):** Em contextos normativos ou de instrução (como regras e responsabilidades de segurança), **must** expressa **obrigação, dever ou necessidade indispensável** (_"é obrigatório / é preciso que..."_).
+- **Demais Modais do Enunciado:**
+- **may:** possibilidade ou permissão (_pode ser que..._);
+- **can:** capacidade, habilidade ou possibilidade prática (_conseguimos / podemos_);
+- **will:** intenção, compromisso futuro ou previsão (_faremos_);
+- **could:** possibilidade hipotética ou potencial consequência (_poderiam_).
+
+---
+
+#### 3. Quadro-Resumo da Questão
+
+| Alternativa | Modal em Destaque | Função / Nuance Semântica no Contexto                                            | Expressa Obrigação? |
+| ----------- | ----------------- | -------------------------------------------------------------------------------- | ------------------- |
+| **(A)**     | **may** (l. 7)    | Possibilidade (_talvez alguns de vocês conheçam..._)                             | Não                 |
+| **(B)**     | **can** (l. 11)   | Capacidade / possibilidade (_nós conseguimos fazer isso_)                        | Não                 |
+| **(C)**     | **will** (l. 14)  | Intenção / compromisso futuro (_faremos o que for preciso_)                      | Não                 |
+| **(D)**     | **must** (l. 30)  | **Obrigação / necessidade prévia** (_vocês devem/precisam primeiro entender..._) | **Sim**             |
+| **(E)**     | **could** (l. 63) | Possibilidade / consequência potencial (_poderiam impedir..._)                   | Não                 |
+
+- **Gabarito:** **Letra (D)**
+
+---
+
+#### 4. Pontos de Atenção para a Prova
+
+- **Distinção entre obrigação (_must_) e previsão/intenção (_will_):** Em _"and will do what is necessary"_ (linhas 14-15), o falante assume o compromisso do que **vai fazer** pela equipe; já em _"you must first understand..."_ (linhas 30-31), estabelece um **requisito/obrigação** para reconhecer perigos.
+- **Cuidado com _could_ como passado de _can_:** Na linha 63 (_"Those obstructions could keep you from exiting..."_), _could_ não indica habilidade no passado, mas uma **possibilidade/risco** caso haja obstruções.
+- **Reconhecimento da estrutura dos modais:** Note que logo após _must_ vem o advérbio _first_ e o verbo principal _understand_ no infinitivo sem _to_, reforçando o caráter de etapa obrigatória inicial.
+
+---
+
+#### 5. Justificativa Detalhada
+
+Na seção _Responsibility Number One - Recognize Hazards_, o autor explica o que é preciso para identificar riscos de segurança e saúde: _"In order to do that, you **must** first understand what constitutes a hazard."_ (linhas 30-31).
+
+O auxiliar modal **must** exprime aqui uma **obrigação / exigência necessária** (para conseguir reconhecer os perigos, o trabalhador precisa, antes de tudo, compreender o que caracteriza um perigo). As demais alternativas expressam possibilidade (_may_, _could_), capacidade (_can_) ou intenção/compromisso futuro (_will_), não obrigação.
+
+---
+
+#### 6. Análise das Alternativas
+
+- **(A) Incorreta.** **May** indica possibilidade (_"Some of you may be familiar..."_ = alguns de vocês talvez estejam familiarizados...).
+- **(B) Incorreta.** **Can** expressa capacidade/possibilidade de ação conjunta (_"we can do it."_ = nós conseguimos fazer isso).
+- **(C) Incorreta.** **Will** expressa intenção/compromisso futuro do falante/equipe (_"will do what is necessary"_ = farão o que for necessário).
+- **(D) Correta.** **Must** veicula a ideia de **obrigação/necessidade** na exigência de compreender previamente o que constitui um perigo.
+- **(E) Incorreta.** **Could** indica possibilidade de consequência negativa (_"could keep you from exiting..."_ = poderiam impedir que você saísse...).
+
+---
+
+#### 7. Dicas para a Prova (Padrão Cesgranrio)
+
+1. **Associe _must_ e _have to_ à ideia de obrigação ou necessidade forte**, mas verifique sempre o sentido no contexto (em alguns casos, _must_ também pode expressar dedução lógica, como _"She must be tired"_).
+2. **Traduza a frase inteira com o modal no lugar:** Em _"you **must** first understand..."_, a ideia de dever/exigência fica clara ao ler _"vocês precisam/devem primeiro entender..."_.
+3. **Elimine os modais de possibilidade e futuro primeiro:** Quando a pergunta pedir _obligation_ ou _necessity_, _may_, _might_, _could_ e _will_ costumam ser os primeiros alvos de exclusão, salvo exceções contextuais específicas.
+
+---
+
+---
+
+<!-- resolver a questão no contexto do concurso transpetro com banca cesgranrio:
+  - identificar a área de conhecimento da questão (classifique a área de conhecimento e as devidas sub-áreas de conhecimento, listando os itens constante em cada sub-area);
+  - conceitos fundamentais;
+  - quadro-resumo;
+  - pontos de atenção para a prova;
+  - apresentar uma justificativa detalhada;
+  - análise das alternativas;
+  - dicas para a prova; -->
+
 ### 18
 
 Based on the meanings in the text, it is clear that
@@ -1569,6 +2148,94 @@ Based on the meanings in the text, it is clear that
 (E) &nbsp; “odds” (line 77) and **probabilities** do not have equivalent meanings.
 
 ---
+
+A alternativa correta é a **(A) “sole” (line 9) and only express similar ideas.**
+
+---
+
+#### 1. Identificação da Área de Conhecimento
+
+- **Área:** Língua Inglesa (Conhecimentos Básicos – Concurso Transpetro / Banca Cesgranrio)
+- **Subáreas de Conhecimento:**
+- **Semântica e Relações Lexicais:**
+- Sinonímia (_synonyms_ / _similar ideas_) e antonímia (_antonyms_ / _contradictory ideas_);
+- Inferência de significado pelo contexto (_contextual meaning_);
+- Falsos cognatos e vocabulário específico de segurança e probabilidades (_sole_, _injured_, _ensure_, _subtle_, _odds_).
+
+- **Leitura e Compreensão de Textos (Reading Comprehension):**
+- Verificação da equivalência semântica de vocábulos inseridos em trechos específicos do texto-base.
+
+---
+
+#### 2. Conceitos Fundamentais
+
+- **Sinonímia Contextual (_Similar Ideas / Synonyms_):** Duas palavras são sinônimas no contexto quando podem expressar sentidos equivalentes naquela ocorrência específica sem distorcer a mensagem. No trecho _"The **sole** purpose of this agency is to keep American workers safe"_ (linhas 8–9), o adjetivo **sole** significa **"único / exclusivo"**, expressando a mesma ideia de **only** (_"The **only** purpose..."_).
+- **Antonímia (_Antonyms_):** Palavras de sentidos opostos, como ocorre entre **subtle** (_sutil, discreto, pouco perceptível_, linha 41) e **obvious** (_óbvio, evidente, visível_, linha 31), que o próprio texto contrapõe.
+- **Vocábulos-chave das demais opções:**
+- **injured** (ferido/machucado) e **hurt** (machucado/ferido) são **sinônimos**, e não antônimos;
+- **ensure** (assegurar, garantir) e **guarantee** (garantir) são **sinônimos**, e não ideias contraditórias;
+- **odds** (chances, probabilidades) e **probabilities** (probabilidades) têm **significados equivalentes** no contexto (_"improve our odds"_ = aumentar nossas chances/probabilidades).
+
+---
+
+#### 3. Quadro-Resumo da Questão
+
+| Alternativa | Par de Palavras                      | Relação Real no Contexto               | Afirmação da Alternativa          | Julgamento  |
+| ----------- | ------------------------------------ | -------------------------------------- | --------------------------------- | ----------- |
+| **(A)**     | **sole** (l. 9) / **only**           | Sinônimos (_único / exclusivo_)        | _express similar ideas_           | **Correta** |
+| **(B)**     | **injured** (l. 15) / **hurt**       | Sinônimos (_ferido / machucado_)       | _are antonyms_                    | Incorreta   |
+| **(C)**     | **ensure** (l. 21) / **guarantee**   | Sinônimos (_garantir / assegurar_)     | _express contradictory ideas_     | Incorreta   |
+| **(D)**     | **subtle** (l. 41) / **obvious**     | Antônimos (_sutil_ vs. _óbvio_)        | _are synonyms_                    | Incorreta   |
+| **(E)**     | **odds** (l. 77) / **probabilities** | Sinônimos (_chances / probabilidades_) | _do not have equivalent meanings_ | Incorreta   |
+
+- **Gabarito:** **Letra (A)**
+
+---
+
+#### 4. Pontos de Atenção para a Prova
+
+- **Falso cognato _sole_:** Em português, _sole_ lembra "sol" ou "sola" (de sapato, substantivo que também existe em inglês), mas como adjetivo antes de substantivo (_"The **sole** purpose"_), significa **único, exclusivo** (_only_).
+- **Atenção aos termos metalinguísticos da questão:** A Cesgranrio mistura afirmações afirmativas (_express similar ideas_, _are synonyms_) e negativas (_are antonyms_, _express contradictory ideas_, _do not have equivalent meanings_). É indispensável verificar tanto o sentido das palavras quanto a relação lógica declarada na alternativa.
+- **Palavra _odds_ em textos corporativos:** Embora _odd_ como adjetivo signifique _estranho_ ou _ímpar_, o substantivo plural **odds** (especialmente em expressões como _improve our odds_, linha 77) significa **chances / probabilidades** (_probabilities_).
+
+---
+
+#### 5. Justificativa Detalhada
+
+Na linha 9, o texto afirma: _"The **sole** purpose of this agency is to keep American workers safe."_ (O **único** propósito desta agência é manter os trabalhadores americanos seguros). Nesse contexto, o adjetivo **sole** desempenha exatamente o mesmo papel semântico que **only** (_"The **only** purpose..."_), indicando exclusividade.
+
+Todas as demais alternativas invertem propositalmente a relação semântica entre os pares de palavras apresentados (chamando sinônimos de antônimos/contraditórios/não equivalentes, ou chamando antônimos de sinônimos). Assim, a única afirmação verdadeira é a **(A)**.
+
+---
+
+#### 6. Análise das Alternativas
+
+- **(A) Correta.** **Sole** (l. 9) significa _único/exclusivo_, expressando ideia semelhante a **only** (_"The sole/only purpose"_).
+- **(B) Incorreta.** **Injured** (l. 15 — _"prevent you from being injured"_) e **hurt** (l. 26 — _"people are going to get hurt"_) são **sinônimos** (feridos/machucados), e não antônimos.
+- **(C) Incorreta.** **Ensure** (l. 21 — _"have to ensure that..."_) e **guarantee** são **sinônimos** (garantir/assegurar), não ideias contraditórias.
+- **(D) Incorreta.** **Subtle** (l. 41 — _sutil_) e **obvious** (l. 31 — _óbvio_) são **antônimos** (palavras de sentidos opostos), e não sinônimos.
+- **(E) Incorreta.** **Odds** (l. 77 — _"improve our odds"_) e **probabilities** possuem **significados equivalentes** (chances, probabilidades), contrariando a negativa da alternativa.
+
+---
+
+#### 7. Dicas para a Prova (Padrão Cesgranrio)
+
+1. **Faça um mapa visual rápido (`=` para sinônimos, `≠` para antônimos):** Ao ler cada alternativa, escreva `=` ou `≠` entre as duas palavras e compare com o que a frase diz (_synonyms / similar_ = `=`; _antonyms / contradictory / do not have equivalent_ = `≠`). Onde houver choque entre o símbolo real e o texto da alternativa, elimine.
+2. **Use o próprio texto como dicionário:** Observe que **injured** (l. 15) e **hurt** (l. 26) aparecem no texto em contextos paralelos de prevenção de acidentes, e **obvious** (l. 31) aparece em contraste direto (_however_) com **subtle** (l. 34 e 41).
+3. **Guarde o par _sole = only_ e _ensure = guarantee_:** São equivalências lexicais recorrentes em provas de interpretação da Cesgranrio.
+
+---
+
+---
+
+<!-- resolver a questão no contexto do concurso transpetro com banca cesgranrio:
+  - identificar a área de conhecimento da questão (classifique a área de conhecimento e as devidas sub-áreas de conhecimento, listando os itens constante em cada sub-area);
+  - conceitos fundamentais;
+  - quadro-resumo;
+  - pontos de atenção para a prova;
+  - apresentar uma justificativa detalhada;
+  - análise das alternativas;
+  - dicas para a prova; -->
 
 ### 19
 
@@ -1582,6 +2249,97 @@ The expression in **boldface** introduces the idea of consequence in the fragmen
 
 ---
 
+A alternativa correta é a **(C) “As a result of your safety training and meetings like these, some things may come to mind.” (lines 35-37)**.
+
+---
+
+#### 1. Identificação da Área de Conhecimento
+
+- **Área:** Língua Inglesa (Conhecimentos Básicos – Concurso Transpetro / Banca Cesgranrio)
+- **Subáreas de Conhecimento:**
+- **Coesão Textual e Conectivos (_Linking Words / Discourse Markers_):**
+- Relações lógico-semânticas entre orações e períodos (causa e consequência/resultado, finalidade, contraste/oposição e concessão);
+- Locuções prepositivas e conjunções (_as a result of_, _in order to_, _yet_, _however_, _while_).
+
+- **Leitura e Compreensão de Textos (Reading Comprehension):**
+- Interpretação do encadeamento argumentativo e das relações de sentido no discurso técnico-corporativo.
+
+---
+
+#### 2. Conceitos Fundamentais
+
+- **Conectivos de Consequência / Resultado (_Result / Consequence_):** Expressões que estabelecem uma relação de causa e efeito, indicando que determinado fato decorre diretamente de outro. A locução **as a result of** (_como resultado de / em consequência de_) liga o fator gerador (_safety training and meetings_) ao seu efeito (_some things may come to mind_).
+- **Principais Relações Lógicas das Demais Alternativas:**
+- **Contraste / Oposição (_Contrast_):** _Yet_ (contudo, porém) e _However_ (entretanto, todavia);
+- **Finalidade (_Purpose_):** _In order to_ (a fim de, para);
+- **Concessão (_Concession_):** _While_ (embora, ainda que — quando usado no início de oração para contrapor duas ideias).
+
+---
+
+#### 3. Quadro-Resumo da Questão
+
+| Alternativa | Expressão em Destaque      | Tradução Contextual                        | Relação Lógico-Semântica     |
+| ----------- | -------------------------- | ------------------------------------------ | ---------------------------- |
+| **(A)**     | **Yet** (l. 12)            | Contudo / Porém                            | Contraste / Oposição         |
+| **(B)**     | **In order to** (l. 30)    | A fim de / Para                            | Finalidade (_purpose_)       |
+| **(C)**     | **As a result of** (l. 35) | **Como resultado de / Em consequência de** | **Consequência / Resultado** |
+| **(D)**     | **However** (l. 53)        | Entretanto / Contudo                       | Contraste / Oposição         |
+| **(E)**     | **While** (l. 75)          | Embora / Ainda que                         | Concessão / Contraste        |
+
+- **Gabarito:** **Letra (C)**
+
+---
+
+#### 4. Pontos de Atenção para a Prova
+
+- **Não confunda _yet_ em início de frase com _ainda_:** No final de frases negativas ou interrogativas, _yet_ significa "ainda" (_not yet_). Porém, no início de orações seguido de vírgula (**"Yet, complying with..."**), funciona como conectivo adversativo equivalente a _but / however_ (contudo, porém).
+- **Atenção ao valor concessivo de _while_:** Embora _while_ seja muito conhecido como conectivo de tempo (_enquanto_), em textos argumentativos da Cesgranrio ele aparece com frequência no início de períodos com valor de **concessão/contraste** (_embora / ainda que_), como na linha 75.
+- **Diferença estrutural entre _as a result_ e _as a result of_:** _As a result_ (sem _of_) antecede a consequência (_"..., as a result, ..."_); já **as a result of** (com _of_) é seguido por um sintagma nominal (o fator causador) e introduz a relação de consequência que se concretiza na oração principal.
+
+---
+
+#### 5. Justificativa Detalhada
+
+No fragmento _"As a result of your safety training and meetings like these, some things may come to mind."_ (linhas 35-37), a locução **as a result of** (_como resultado de / em consequência de_) estabelece claramente o nexo de **consequência** entre o treinamento de segurança/reuniões e o fato de certos exemplos virem à mente dos trabalhadores.
+
+As demais alternativas apresentam conectivos de **contraste/oposição** (_Yet_, _However_), **finalidade** (_In order to_) e **concessão** (_While_), não expressando consequência. Portanto, a resposta correta é a **(C)**.
+
+---
+
+#### 6. Análise das Alternativas
+
+- **(A) Incorreta.** **Yet** introduz uma ideia de **contraste/oposição** (_"Contudo, cumprir regulamentos não é o verdadeiro motivo..."_).
+- **(B) Incorreta.** **In order to** introduz uma ideia de **finalidade/objetivo** (_"A fim de fazer isso, você deve primeiro entender..."_).
+- **(C) Correta.** **As a result of** introduz explicitamente a relação de **consequência/resultado** (_"Como resultado do seu treinamento de segurança e de reuniões como esta, algumas coisas podem vir à mente"_).
+- **(D) Incorreta.** **However** introduz uma ideia de **contraste/oposição** (_"Entretanto, se houver um recipiente químico sem rótulo..."_).
+- **(E) Incorreta.** **While** introduz uma ideia de **concessão/contraste** (_"Embora nada que façamos possa eliminar completamente a ameaça de um incidente..."_).
+
+---
+
+#### 7. Dicas para a Prova (Padrão Cesgranrio)
+
+1. **Domine os blocos de conectivos mais cobrados pela banca:**
+
+- **Consequência / Resultado:** _as a result (of)_, _therefore_, _thus_, _consequently_, _hence_, _so_;
+- **Contraste / Concessão:** _however_, _yet_, _but_, _although_, _though_, _even though_, _while_, _whereas_, _despite_, _in spite of_;
+- **Finalidade:** _in order to_, _so as to_, _so that_.
+
+2. **Elimine pares equivalentes:** Se duas alternativas trazem conectivos com a mesma função (como **Yet** na A e **However** na D, ambos de contraste), você já sabe que nenhuma das duas pode ser a resposta única.
+3. **Analise sempre a palavra-núcleo da locução:** Em **as a _result_ of**, o próprio substantivo _result_ (resultado) já entrega a relação de consequência de forma imediata.
+
+---
+
+---
+
+<!-- resolver a questão no contexto do concurso transpetro com banca cesgranrio:
+  - identificar a área de conhecimento da questão (classifique a área de conhecimento e as devidas sub-áreas de conhecimento, listando os itens constante em cada sub-area);
+  - conceitos fundamentais;
+  - quadro-resumo;
+  - pontos de atenção para a prova;
+  - apresentar uma justificativa detalhada;
+  - análise das alternativas;
+  - dicas para a prova; -->
+
 ### 20
 
 According to the text, it is clear that the author
@@ -1594,10 +2352,111 @@ According to the text, it is clear that the author
 
 ---
 
+A alternativa correta é a **(B) expects to be kept informed of potential situations that may be dangerous.**
+
+---
+
+#### 1. Identificação da Área de Conhecimento
+
+- **Área:** Língua Inglesa (Conhecimentos Básicos – Concurso Transpetro / Banca Cesgranrio)
+- **Subáreas de Conhecimento:**
+- **Leitura e Compreensão de Textos (Reading Comprehension):**
+- Identificação de informações explícitas e implícitas atribuídas ao autor/orador (_According to the text, it is clear that the author..._);
+- Paráfrase e síntese de ideias-chave distribuídas nas seções do texto;
+- Reconhecimento de contradições lógicas nos distratores.
+
+- **Vocabulário e Semântica Contextual:**
+- Léxico corporativo de prevenção de riscos (_count on_, _let us know_, _possible problems_, _hazards_, _input_, _team effort_).
+
+---
+
+#### 2. Conceitos Fundamentais
+
+- **Identificação da Perspectiva do Autor (_Author's Stance / Expectations_):** Questões iniciadas por _"According to the text, it is clear that the author..."_ exigem cruzar as afirmações das alternativas com declarações diretas do falante no texto, descartando opções que invertam ou distorçam sua posição.
+- **Comunicação Proativa de Riscos (_Report Hazards / Counting on Input_):** Ao longo do discurso, o supervisor (que fala na 1ª pessoa: _I_, _we_, _us_) deixa claro que conta com os funcionários para informar problemas potenciais e sugestões de segurança:
+- _"we’re counting on you to let us know about possible problems."_ (linhas 48–49);
+- _"you have to correct them or report them to someone who can."_ (linhas 49–51);
+- _"I’m counting on input from all of you. Let’s keep communicating..."_ (linhas 78–79).
+
+- **Paráfrase Equivalente:** _"expects to be kept informed of potential situations that may be dangerous"_ traduz com exatidão a expectativa do supervisor (_"we’re counting on you to let us know about possible problems"_).
+
+---
+
+#### 3. Quadro-Resumo da Questão
+
+| Alternativa | Afirmação sobre o Autor                                                                      | Confronto com o Texto                                                                                                                     | Julgamento  |
+| ----------- | -------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| **(A)**     | Acredita que riscos laborais não podem ser reduzidos por esforço em equipe e comprometimento | Contraria as linhas 76–77: _"we can work together to improve our odds. (...) this must be a real team effort"_                            | Incorreta   |
+| **(B)**     | **Espera ser mantido informado sobre situações potenciais que possam ser perigosas**         | **Confirma as linhas 48–49 (_"counting on you to let us know about possible problems"_) e 78–79 (_"counting on input from all of you"_)** | **Correta** |
+| **(C)**     | Considera a cooperação dos trabalhadores uma medida irrelevante para melhorar a segurança    | Contraria as linhas 16–18 (_"keeping our workplace safe takes input from everyone"_)                                                      | Incorreta   |
+| **(D)**     | Defende que a gerência corporativa é responsável por todas as questões de segurança          | Contraria as linhas 17–24 (divide responsabilidades entre gerência, supervisores e trabalhadores)                                         | Incorreta   |
+| **(E)**     | Sente que sugestões dos colegas de trabalho são inúteis para identificar perigos             | Contraria as linhas 71–73 (_"If you have ideas for improving the safety of your job or that of co-workers, share them."_)                 | Incorreta   |
+
+- **Gabarito:** **Letra (B)**
+
+---
+
+#### 4. Pontos de Atenção para a Prova
+
+- **Identifique quem é o "autor/falante" no texto:** O texto é a fala de um supervisor (_"Supervisors, including myself..."_, linha 21). Portanto, pronomes como _we_ e _us_ em _"we’re counting on you to let us know"_ incluem diretamente o próprio falante.
+- **Observe o padrão dos quatro distratores negativos:** As alternativas **(A)** (_cannot be reduced_), **(C)** (_irrelevant_), **(D)** (_all issues_ — generalização falsa) e **(E)** (_useless_) atribuem ao autor uma postura derrotista, autoritária ou contrária ao trabalho em equipe — exatamente o oposto do tom colaborativo de todo o texto.
+- **Equivalência lexical importante:**
+- _count on you to let us know_ = _expects to be kept informed_;
+- _possible problems / hazards_ = _potential situations that may be dangerous_.
+
+---
+
+#### 5. Justificativa Detalhada
+
+Na seção _Responsibility Number Two - Report Hazards_, o orador afirma explicitamente: _"Nobody knows your job as well as you do, so we’re counting on you to let us know about possible problems."_ (linhas 47–49). Na sequência, reforça a obrigação de relatar os riscos que o funcionário não puder corrigir sozinho (linhas 49–55) e encerra o discurso destacando a importância da comunicação contínua (_"I’m counting on input from all of you. Let’s keep communicating and continue to improve safety."_, linhas 78–79).
+
+Esses trechos comprovam que o autor **espera ser mantido informado sobre possíveis situações perigosas** (_expects to be kept informed of potential situations that may be dangerous_), tornando a alternativa **(B)** a única correta.
+
+---
+
+#### 6. Análise das Alternativas
+
+- **(A) Incorreta.** O autor afirma o oposto nas linhas 76–77: embora nada elimine 100% do risco, o trabalho em equipe (_team effort_) melhora as chances de evitar incidentes (_improve our odds_).
+- **(B) Correta.** Parafraseia fielmente a expectativa expressa em _"we’re counting on you to let us know about possible problems"_ (linhas 48–49) e reforçada em _"counting on input from all of you"_ (linha 78).
+- **(C) Incorreta.** A cooperação dos trabalhadores é tratada como indispensável ao longo de todo o texto (_"takes input from everyone"_, linha 17), jamais como _irrelevant_.
+- **(D) Incorreta.** A gerência (_upper management_) é responsável apenas por aprovar a compra de equipamentos seguros (linhas 19–20); supervisores e trabalhadores têm suas próprias parcelas de responsabilidade na cadeia de segurança.
+- **(E) Incorreta.** Nas linhas 71–73 (_Keep Thinking_), o autor incentiva expressamente o compartilhamento de ideias entre colegas para aprimorar a segurança (_"share them"_), não as considerando _useless_ (inúteis).
+
+---
+
+#### 7. Dicas para a Prova (Padrão Cesgranrio)
+
+1. **Verifique a coerência com a tese central do texto:** Em questões de compreensão global no encerramento de um bloco de itens (como a última questão do texto), o gabarito sempre alinha-se ao eixo central da mensagem do autor, enquanto os distratores negam ideias-chave explícitas.
+2. **Desconfie de adjetivos depreciativos ou absolutos:** Palavras como _irrelevant_ (C), _all_ (D) e _useless_ (E) costumam sinalizar distorções criadas pela banca para testar a leitura atenta.
+3. **Domine expressões idiomáticas de expectativa e comunicação:** _Count on someone_ (contar com alguém) e _let someone know_ (avisar / manter alguém informado) aparecem com alta frequência em diálogos e discursos corporativos da Cesgranrio.
+
+---
+
+---
+
+# CONHECIMENTOS ESPECÍFICOS
+
+## BLOCO 1
+
+---
+
+---
+
+<!-- resolver a questão no contexto do concurso transpetro com banca cesgranrio:
+  - identificar a área de conhecimento da questão (classifique a área de conhecimento e as devidas sub-áreas de conhecimento, listando os itens constante em cada sub-area);
+  - conceitos fundamentais;
+  - quadro-resumo;
+  - pontos de atenção para a prova;
+  - apresentar uma justificativa detalhada;
+  - análise das alternativas;
+  - dicas para a prova; -->
+
 ### 21
 
 Um sistema dinâmico foi modelado segundo a equação diferencial a seguir, na qual a função forçante é a tensão u(t) e a variável independente é a intensidade de corrente i(t).
+
 RC d²i/dt² + L di/dt + Ri = LC d²u/dt² + u
+
 A função de transferência do sistema elétrico é
 
 (A) &nbsp; G(s) = I(s)/U(s) = (LCs² + 1)/(RCs² + Ls + R)  
@@ -1607,6 +2466,19 @@ A função de transferência do sistema elétrico é
 (E) &nbsp; G(s) = I(s)/U(s) = (LCs² + 1)/(RCs² + Rs + 1)
 
 ---
+
+---
+
+---
+
+<!-- resolver a questão no contexto do concurso transpetro com banca cesgranrio:
+  - identificar a área de conhecimento da questão (classifique a área de conhecimento e as devidas sub-áreas de conhecimento, listando os itens constante em cada sub-area);
+  - conceitos fundamentais;
+  - quadro-resumo;
+  - pontos de atenção para a prova;
+  - apresentar uma justificativa detalhada;
+  - análise das alternativas;
+  - dicas para a prova; -->
 
 ### 22
 
@@ -1621,6 +2493,19 @@ A utilização de tais guias físicos
 
 ---
 
+---
+
+---
+
+<!-- resolver a questão no contexto do concurso transpetro com banca cesgranrio:
+  - identificar a área de conhecimento da questão (classifique a área de conhecimento e as devidas sub-áreas de conhecimento, listando os itens constante em cada sub-area);
+  - conceitos fundamentais;
+  - quadro-resumo;
+  - pontos de atenção para a prova;
+  - apresentar uma justificativa detalhada;
+  - análise das alternativas;
+  - dicas para a prova; -->
+
 ### 23
 
 A modelagem matemática de sistemas físicos geralmente não é uma tarefa fácil.
@@ -1633,6 +2518,19 @@ Um dos desafios que o engenheiro enfrenta para atingir esse objetivo é
 (E) &nbsp; adotar o uso de ferramentas e procedimentos adequados ao sistema.
 
 ---
+
+---
+
+---
+
+<!-- resolver a questão no contexto do concurso transpetro com banca cesgranrio:
+  - identificar a área de conhecimento da questão (classifique a área de conhecimento e as devidas sub-áreas de conhecimento, listando os itens constante em cada sub-area);
+  - conceitos fundamentais;
+  - quadro-resumo;
+  - pontos de atenção para a prova;
+  - apresentar uma justificativa detalhada;
+  - análise das alternativas;
+  - dicas para a prova; -->
 
 ### 24
 
@@ -1647,6 +2545,19 @@ As chamadas redes de chão de fábrica
 
 ---
 
+---
+
+---
+
+<!-- resolver a questão no contexto do concurso transpetro com banca cesgranrio:
+  - identificar a área de conhecimento da questão (classifique a área de conhecimento e as devidas sub-áreas de conhecimento, listando os itens constante em cada sub-area);
+  - conceitos fundamentais;
+  - quadro-resumo;
+  - pontos de atenção para a prova;
+  - apresentar uma justificativa detalhada;
+  - análise das alternativas;
+  - dicas para a prova; -->
+
 ### 25
 
 A maioria das empresas procura, atualmente, otimizar a conectividade de suas redes através da automação baseada em soluções da tecnologia da informação. Já é comum a interligação de controladores e de outros dispositivos com tendência aos barramentos de campo, que serão gradualmente integrados a outros sistemas de automação.
@@ -1659,6 +2570,19 @@ Tendo em vista a necessidade crescente de segurança no sistema de automação, 
 (E) &nbsp; evitar a comunicação entre os sistemas existentes.
 
 ---
+
+---
+
+---
+
+<!-- resolver a questão no contexto do concurso transpetro com banca cesgranrio:
+  - identificar a área de conhecimento da questão (classifique a área de conhecimento e as devidas sub-áreas de conhecimento, listando os itens constante em cada sub-area);
+  - conceitos fundamentais;
+  - quadro-resumo;
+  - pontos de atenção para a prova;
+  - apresentar uma justificativa detalhada;
+  - análise das alternativas;
+  - dicas para a prova; -->
 
 ### 26
 
@@ -1673,6 +2597,19 @@ O Controlador Lógico Programável (CLP) é definido como dispositivo capaz de a
 
 ---
 
+---
+
+---
+
+<!-- resolver a questão no contexto do concurso transpetro com banca cesgranrio:
+  - identificar a área de conhecimento da questão (classifique a área de conhecimento e as devidas sub-áreas de conhecimento, listando os itens constante em cada sub-area);
+  - conceitos fundamentais;
+  - quadro-resumo;
+  - pontos de atenção para a prova;
+  - apresentar uma justificativa detalhada;
+  - análise das alternativas;
+  - dicas para a prova; -->
+
 ### 27
 
 Um sistema de controle opera com um sensor eletromagnético não linear que converte uma intensidade de corrente i em força F. A função não linear que converte corrente (A) em força (N) é dada por F(i) = 4i³ − 6i² + 2i. Precisando linearizar essa função no ponto nominal de corrente i=1, obtém-se para esse ponto de operação a função linear FL(i) = A + Bi.
@@ -1685,6 +2622,19 @@ Os valores de A e B, respectivamente, são
 (E) &nbsp; −2 e 2
 
 ---
+
+---
+
+---
+
+<!-- resolver a questão no contexto do concurso transpetro com banca cesgranrio:
+  - identificar a área de conhecimento da questão (classifique a área de conhecimento e as devidas sub-áreas de conhecimento, listando os itens constante em cada sub-area);
+  - conceitos fundamentais;
+  - quadro-resumo;
+  - pontos de atenção para a prova;
+  - apresentar uma justificativa detalhada;
+  - análise das alternativas;
+  - dicas para a prova; -->
 
 ### 28
 
@@ -1705,6 +2655,19 @@ O valor do determinante associado à matriz M é
 
 ---
 
+---
+
+---
+
+<!-- resolver a questão no contexto do concurso transpetro com banca cesgranrio:
+  - identificar a área de conhecimento da questão (classifique a área de conhecimento e as devidas sub-áreas de conhecimento, listando os itens constante em cada sub-area);
+  - conceitos fundamentais;
+  - quadro-resumo;
+  - pontos de atenção para a prova;
+  - apresentar uma justificativa detalhada;
+  - análise das alternativas;
+  - dicas para a prova; -->
+
 ### 29
 
 O projeto de um sistema de controle envolve um sinal eletromagnético que se propaga, em função do tempo, de acordo com a equação diferencial linear ẍ = x, sendo x(0) = 0 e ẋ(0) = 2, onde ẋ = dx/dt e ẍ = d²x/dt².
@@ -1718,6 +2681,19 @@ A solução dessa equação, válida unicamente para t ≥ 0, é expressa por
 
 ---
 
+---
+
+---
+
+<!-- resolver a questão no contexto do concurso transpetro com banca cesgranrio:
+  - identificar a área de conhecimento da questão (classifique a área de conhecimento e as devidas sub-áreas de conhecimento, listando os itens constante em cada sub-area);
+  - conceitos fundamentais;
+  - quadro-resumo;
+  - pontos de atenção para a prova;
+  - apresentar uma justificativa detalhada;
+  - análise das alternativas;
+  - dicas para a prova; -->
+
 ### 30
 
 O filtro passa-baixas é o nome comum dado a um circuito eletrônico que permite a passagem de baixas frequências e atenua a amplitude das frequências maiores do que a frequência de corte. Ele consiste em um circuito eletrônico simples dotado de um resistor em série e em um capacitor paralelo com a carga. A frequência de corte é determinada pela escolha da resistência e da capacitância.
@@ -1730,6 +2706,19 @@ Admitindo uma resistência R = 1.000/3 Ω, uma capacitância C = 50 μF e π = 3
 (E) &nbsp; 50
 
 ---
+
+---
+
+---
+
+<!-- resolver a questão no contexto do concurso transpetro com banca cesgranrio:
+  - identificar a área de conhecimento da questão (classifique a área de conhecimento e as devidas sub-áreas de conhecimento, listando os itens constante em cada sub-area);
+  - conceitos fundamentais;
+  - quadro-resumo;
+  - pontos de atenção para a prova;
+  - apresentar uma justificativa detalhada;
+  - análise das alternativas;
+  - dicas para a prova; -->
 
 ### 31
 
@@ -1902,6 +2891,8 @@ Cos 75° = 0,25
 
 ---
 
+## BLOCO 2
+
 ### 42
 
 \[FIGURA\]
@@ -2068,6 +3059,12 @@ A saída que corresponde à saída Z do circuito é a
 (E) &nbsp; 5
 
 ---
+
+---
+
+---
+
+## BLOCO 3
 
 ### 53
 
