@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-'use strict';
+"use strict";
 
 /**
  * gerar-tabela.js
@@ -23,8 +23,8 @@
  * por isso o formato "md" usa apenas tags e atributos permitidos (align).
  */
 
-const fs = require('fs');
-const path = require('path');
+const fs = require("fs");
+const path = require("path");
 
 // ---------------------------------------------------------------------------
 // Utilitários
@@ -32,17 +32,17 @@ const path = require('path');
 
 /** Escapa caracteres especiais de HTML. */
 function escapeHtml(valor) {
-  return String(valor ?? '')
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
-    .replace(/'/g, '&#39;');
+  return String(valor ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
 }
 
 /** Escapa caracteres com significado especial em Markdown (modo pipe). */
 function escapeMarkdown(valor) {
-  return escapeHtml(valor).replace(/([\\`*_[\]|#~])/g, '\\$1');
+  return escapeHtml(valor).replace(/([\\`*_[\]|#~])/g, "\\$1");
 }
 
 /**
@@ -51,31 +51,38 @@ function escapeMarkdown(valor) {
  */
 function preservarRecuo(texto) {
   return texto
-    .replace(/\t/g, '    ')
-    .replace(/^ +/, (espacos) => '&nbsp;'.repeat(espacos.length));
+    .replace(/\t/g, "    ")
+    .replace(/^ +/, (espacos) => "&nbsp;".repeat(espacos.length));
 }
 
 /** Indica se o número da linha deve ser exibido (múltiplos de 5). */
 function numeroVisivel(item) {
   const numero = Number(item.linha);
-  return Number.isInteger(numero) && numero > 0 && numero % 5 === 0 ? numero : '';
+  return Number.isInteger(numero) && numero > 0 && numero % 5 === 0
+    ? numero
+    : "";
 }
 
 /** Lê e faz o parse do JSON, com mensagens de erro claras. */
 function lerJson(caminho) {
   let conteudo;
   try {
-    conteudo = fs.readFileSync(caminho, 'utf8');
+    conteudo = fs.readFileSync(caminho, "utf8");
   } catch (err) {
-    throw new Error(`Não foi possível ler o arquivo "${caminho}": ${err.message}`, { cause: err });
+    throw new Error(
+      `Não foi possível ler o arquivo "${caminho}": ${err.message}`,
+      { cause: err },
+    );
   }
 
-  conteudo = conteudo.replace(/^\uFEFF/, ''); // remove BOM
+  conteudo = conteudo.replace(/^\uFEFF/, ""); // remove BOM
 
   try {
     return JSON.parse(conteudo);
   } catch (err) {
-    throw new Error(`JSON inválido em "${caminho}": ${err.message}`, { cause: err });
+    throw new Error(`JSON inválido em "${caminho}": ${err.message}`, {
+      cause: err,
+    });
   }
 }
 
@@ -86,15 +93,23 @@ function obterTextos(dados) {
     .sort((a, b) => parseInt(a.slice(5), 10) - parseInt(b.slice(5), 10));
 
   if (chaves.length === 0) {
-    throw new Error('Nenhuma chave de texto ("texto1", "texto2", ...) encontrada no JSON.');
+    throw new Error(
+      'Nenhuma chave de texto ("texto1", "texto2", ...) encontrada no JSON.',
+    );
   }
 
   return chaves.map((chave) => {
     const texto = dados[chave];
     if (!texto || !Array.isArray(texto.linhas)) {
-      throw new Error(`A chave "${chave}" não possui a estrutura esperada (titulo/linhas).`);
+      throw new Error(
+        `A chave "${chave}" não possui a estrutura esperada (titulo/linhas).`,
+      );
     }
-    return { chave, titulo: String(texto.titulo ?? chave), linhas: texto.linhas };
+    return {
+      chave,
+      titulo: String(texto.titulo ?? chave),
+      linhas: texto.linhas,
+    };
   });
 }
 
@@ -104,10 +119,12 @@ function obterTextos(dados) {
  * Se a chave não existir, avisa e segue apenas com os textos.
  */
 function obterQuestoes(dados) {
-  const lista = dados.questoes ?? dados['questões'];
+  const lista = dados.questoes ?? dados["questões"];
 
   if (lista === undefined) {
-    console.warn('Aviso: chave "questoes" não encontrada; gerando apenas os textos.');
+    console.warn(
+      'Aviso: chave "questoes" não encontrada; gerando apenas os textos.',
+    );
     return [];
   }
   if (!Array.isArray(lista)) {
@@ -116,13 +133,17 @@ function obterQuestoes(dados) {
 
   return lista.map((q, i) => {
     const posicao = i + 1;
-    if (!q || typeof q.alternativas !== 'object' || q.alternativas === null) {
-      throw new Error(`A questão na posição ${posicao} não possui o objeto "alternativas".`);
+    if (!q || typeof q.alternativas !== "object" || q.alternativas === null) {
+      throw new Error(
+        `A questão na posição ${posicao} não possui o objeto "alternativas".`,
+      );
     }
     return {
       numero: q.numero ?? posicao,
-      texto: String(q.texto ?? ''),
-      alternativas: Object.entries(q.alternativas).sort(([a], [b]) => a.localeCompare(b)),
+      texto: String(q.texto ?? ""),
+      alternativas: Object.entries(q.alternativas).sort(([a], [b]) =>
+        a.localeCompare(b),
+      ),
     };
   });
 }
@@ -133,27 +154,33 @@ function obterQuestoes(dados) {
 
 /** Questões em Markdown (usado nos formatos "md" e "md-pipe"). */
 function secaoQuestoesMarkdown(questoes) {
-  if (questoes.length === 0) return '';
+  if (questoes.length === 0) return "";
 
   const blocos = questoes.map((q) => {
     const alternativas = q.alternativas
-      .map(([letra, texto]) => `- **${escapeMarkdown(letra)})** ${escapeMarkdown(texto)}`)
-      .join('\n');
+      .map(
+        ([letra, texto]) =>
+          `- **${escapeMarkdown(letra)})** ${escapeMarkdown(texto)}`,
+      )
+      .join("\n");
     return `### Questão ${escapeMarkdown(q.numero)}\n\n${escapeMarkdown(q.texto)}\n\n${alternativas}`;
   });
 
-  return `\n## Questões\n\n${blocos.join('\n\n')}\n`;
+  return `\n## Questões\n\n${blocos.join("\n\n")}\n`;
 }
 
 /** Questões em HTML (usado na página completa). */
 function secaoQuestoesHtml(questoes) {
-  if (questoes.length === 0) return '';
+  if (questoes.length === 0) return "";
 
   const blocos = questoes
     .map((q) => {
       const alternativas = q.alternativas
-        .map(([letra, texto]) => `          <li><strong>${escapeHtml(letra)})</strong> ${escapeHtml(texto)}</li>`)
-        .join('\n');
+        .map(
+          ([letra, texto]) =>
+            `          <li><strong>${escapeHtml(letra)})</strong> ${escapeHtml(texto)}</li>`,
+        )
+        .join("\n");
       return `      <article class="questao">
         <h3>Questão ${escapeHtml(q.numero)}</h3>
         <p>${escapeHtml(q.texto)}</p>
@@ -162,7 +189,7 @@ ${alternativas}
         </ul>
       </article>`;
     })
-    .join('\n');
+    .join("\n");
 
   return `\n\n    <section id="questoes">\n      <h2>Questões</h2>\n${blocos}\n    </section>`;
 }
@@ -186,36 +213,41 @@ function tabelaHtmlGithub(linhas) {
   // senão o Markdown encerra o bloco e a tabela quebra.
   const corpo = linhas
     .map((item) => {
-      const texto = item.texto ? preservarRecuo(escapeHtml(item.texto)) : '&nbsp;';
+      const texto = item.texto
+        ? preservarRecuo(escapeHtml(item.texto))
+        : "&nbsp;";
       return [
-        '  <tr>',
+        "  <tr>",
         `    <td align="right">${numeroVisivel(item)}</td>`,
         `    <td>${texto}</td>`,
-        '  </tr>',
-      ].join('\n');
+        "  </tr>",
+      ].join("\n");
     })
-    .join('\n');
+    .join("\n");
 
   return [
-    '<table>',
-    '  <thead>',
-    '    <tr>',
+    "<table>",
+    "  <thead>",
+    "    <tr>",
     '      <th align="right">Linha</th>',
     '      <th align="left">Texto</th>',
-    '    </tr>',
-    '  </thead>',
-    '  <tbody>',
+    "    </tr>",
+    "  </thead>",
+    "  <tbody>",
     corpo,
-    '  </tbody>',
-    '</table>',
-  ].join('\n');
+    "  </tbody>",
+    "</table>",
+  ].join("\n");
 }
 
 function gerarMarkdownHtmlTextos(textos) {
   return (
     textos
-      .map((t) => `## ${t.titulo.replace(/\s+/g, ' ')}\n\n${tabelaHtmlGithub(t.linhas)}`)
-      .join('\n\n') + '\n'
+      .map(
+        (t) =>
+          `## ${t.titulo.replace(/\s+/g, " ")}\n\n${tabelaHtmlGithub(t.linhas)}`,
+      )
+      .join("\n\n") + "\n"
   );
 }
 
@@ -224,19 +256,23 @@ function gerarMarkdownHtmlTextos(textos) {
 // ---------------------------------------------------------------------------
 
 function tabelaPipe(linhas) {
-  const cabecalho = ['| Linha | Texto |', '| ---: | :--- |'];
+  const cabecalho = ["| Linha | Texto |", "| ---: | :--- |"];
   const corpo = linhas.map((item) => {
-    const texto = item.texto ? preservarRecuo(escapeMarkdown(item.texto)) : '&nbsp;';
+    const texto = item.texto
+      ? preservarRecuo(escapeMarkdown(item.texto))
+      : "&nbsp;";
     return `| ${numeroVisivel(item)} | ${texto} |`;
   });
-  return [...cabecalho, ...corpo].join('\n');
+  return [...cabecalho, ...corpo].join("\n");
 }
 
 function gerarMarkdownPipeTextos(textos) {
   return (
     textos
-      .map((t) => `## ${t.titulo.replace(/\s+/g, ' ')}\n\n${tabelaPipe(t.linhas)}`)
-      .join('\n\n') + '\n'
+      .map(
+        (t) => `## ${t.titulo.replace(/\s+/g, " ")}\n\n${tabelaPipe(t.linhas)}`,
+      )
+      .join("\n\n") + "\n"
   );
 }
 
@@ -251,9 +287,9 @@ function gerarPaginaHtml(textos, questoes = []) {
         .map(
           (item) =>
             `        <tr><td class="num">${numeroVisivel(item)}</td>` +
-            `<td class="txt">${item.texto ? escapeHtml(item.texto) : '&nbsp;'}</td></tr>`
+            `<td class="txt">${item.texto ? escapeHtml(item.texto) : "&nbsp;"}</td></tr>`,
         )
-        .join('\n');
+        .join("\n");
 
       return `    <section id="${escapeHtml(t.chave)}">
       <h2>${escapeHtml(t.titulo)}</h2>
@@ -265,7 +301,7 @@ ${corpo}
       </table>
     </section>`;
     })
-    .join('\n\n');
+    .join("\n\n");
 
   return `<!DOCTYPE html>
 <html lang="pt-BR">
@@ -299,34 +335,40 @@ ${secoes}${secaoQuestoesHtml(questoes)}
 // ---------------------------------------------------------------------------
 
 const GERADORES = {
-  md: { gerar: gerarMarkdownHtml, extensao: 'md' },
-  'md-pipe': { gerar: gerarMarkdownPipe, extensao: 'md' },
-  html: { gerar: gerarPaginaHtml, extensao: 'html' },
+  md: { gerar: gerarMarkdownHtml, extensao: "md" },
+  "md-pipe": { gerar: gerarMarkdownPipe, extensao: "md" },
+  html: { gerar: gerarPaginaHtml, extensao: "html" },
 };
 
 function main() {
   const args = process.argv.slice(2);
-  const opcaoFormato = args.find((a) => a.startsWith('--formato='));
-  const posicionais = args.filter((a) => !a.startsWith('--'));
+  const opcaoFormato = args.find((a) => a.startsWith("--formato="));
+  const posicionais = args.filter((a) => !a.startsWith("--"));
 
-  const formato = opcaoFormato ? opcaoFormato.split('=')[1] : 'md';
+  const formato = opcaoFormato ? opcaoFormato.split("=")[1] : "md";
 
   try {
     if (!GERADORES[formato]) {
-      throw new Error(`Formato "${formato}" inválido. Use: ${Object.keys(GERADORES).join(', ')}.`);
+      throw new Error(
+        `Formato "${formato}" inválido. Use: ${Object.keys(GERADORES).join(", ")}.`,
+      );
     }
 
     const { gerar, extensao } = GERADORES[formato];
-    const entrada = path.resolve(posicionais[0] || './Transpetro 2018/Transpetro-2018-21.json');
+    const entrada = path.resolve(
+      posicionais[0] || "./Transpetro 2012/Transpetro-2012-06.json",
+    );
     const saida = path.resolve(posicionais[1] || `saida.${extensao}`);
 
     const dados = lerJson(entrada);
     const textos = obterTextos(dados);
     const questoes = obterQuestoes(dados);
-    fs.writeFileSync(saida, gerar(textos, questoes), 'utf8');
+    fs.writeFileSync(saida, gerar(textos, questoes), "utf8");
 
     console.log(`Arquivo gerado (${formato}): ${saida}`);
-    console.log(`  ${textos.length} texto(s) e ${questoes.length} questão(ões).`);
+    console.log(
+      `  ${textos.length} texto(s) e ${questoes.length} questão(ões).`,
+    );
   } catch (err) {
     console.error(`Erro: ${err.message}`);
     process.exit(1);

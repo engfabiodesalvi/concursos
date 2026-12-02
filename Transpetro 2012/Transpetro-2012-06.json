@@ -1,0 +1,1142 @@
+{
+  "texto1": {
+    "titulo": "Science fiction",
+    "subtitulo": "",
+    "autor": "Carlos Drummond de Andrade",
+    "fonte": "ANDRADE, Carlos Drummond de. Science fiction. Poesia e prosa. Rio de Janeiro: Nova Aguilar, 1988, p. 330-331.",
+    "linhas": [
+      {
+        "linha": 1,
+        "texto": "O marciano encontrou-me na rua"
+      },
+      {
+        "linha": 2,
+        "texto": "e teve medo de minha impossibilidade humana."
+      },
+      {
+        "linha": 3,
+        "texto": "Como pode existir, pensou consigo, um ser"
+      },
+      {
+        "linha": 4,
+        "texto": "que no existir põe tamanha anulação de existência?"
+      },
+      {
+        "linha": 5,
+        "texto": "Afastou-se o marciano, e persegui-o."
+      },
+      {
+        "linha": 6,
+        "texto": "Precisava dele como de um testemunho."
+      },
+      {
+        "linha": 7,
+        "texto": "Mas, recusando o colóquio, desintegrou-se"
+      },
+      {
+        "linha": 8,
+        "texto": "no ar constelado de problemas."
+      },
+      {
+        "linha": 9,
+        "texto": "E fiquei só em mim, de mim ausente."
+      }
+    ]
+  },
+  "texto2": {
+    "titulo": "Safety Meeting Presentation",
+    "subtitulo": "",
+    "autor": "",
+    "fonte": "Available at: <http://www.ncsu.edu/ehs/www99/right/training/meeting/emplores.html>. Retrieved on: April 1st, 2012. Adapted.",
+    "linhas": [
+      {
+        "linha": 1,
+        "texto": "Today’s meeting is really about you. I can stand"
+      },
+      {
+        "linha": 2,
+        "texto": "in front of you and talk about working safely and what"
+      },
+      {
+        "linha": 3,
+        "texto": "procedures to follow until I’m blue in the face. But until"
+      },
+      {
+        "linha": 4,
+        "texto": "you understand the need for working safely, until you"
+      },
+      {
+        "linha": 5,
+        "texto": "are willing to be responsible for your safety, it doesn’t"
+      },
+      {
+        "linha": 6,
+        "texto": "mean a whole lot."
+      },
+      {
+        "linha": 7,
+        "texto": "Some of you may be familiar with OSHA – the"
+      },
+      {
+        "linha": 8,
+        "texto": "Occupational Safety & Health Administration. The"
+      },
+      {
+        "linha": 9,
+        "texto": "sole purpose of this agency is to keep American"
+      },
+      {
+        "linha": 10,
+        "texto": "workers safe. Complying with OSHA regulations isn’t"
+      },
+      {
+        "linha": 11,
+        "texto": "always easy, but if we work together, we can do it."
+      },
+      {
+        "linha": 12,
+        "texto": "Yet, complying with regulations is not the real reason"
+      },
+      {
+        "linha": 13,
+        "texto": "for working safely. Our real motive is simple. We care"
+      },
+      {
+        "linha": 14,
+        "texto": "about each and every one of you and will do what is"
+      },
+      {
+        "linha": 15,
+        "texto": "necessary to prevent you from being injured."
+      },
+      {
+        "linha": 16,
+        "texto": "However, keeping our workplace safe takes"
+      },
+      {
+        "linha": 17,
+        "texto": "input from everyone. Management, supervisor, and"
+      },
+      {
+        "linha": 18,
+        "texto": "all of you have to come together on this issue, or"
+      },
+      {
+        "linha": 19,
+        "texto": "we’re in trouble. For example, upper management"
+      },
+      {
+        "linha": 20,
+        "texto": "has to approve the purchase of safe equipment."
+      },
+      {
+        "linha": 21,
+        "texto": "Supervisors, including myself, have to ensure that"
+      },
+      {
+        "linha": 22,
+        "texto": "each of you knows how to use that equipment safely."
+      },
+      {
+        "linha": 23,
+        "texto": "Then it’s up to you to follow through the task and use"
+      },
+      {
+        "linha": 24,
+        "texto": "the equipment as you were trained. If any one part"
+      },
+      {
+        "linha": 25,
+        "texto": "of this chain fails, accidents are going to happen and"
+      },
+      {
+        "linha": 26,
+        "texto": "people are going to get hurt."
+      },
+      {
+        "linha": 27,
+        "texto": "Responsibility Number One - Recognize Hazards"
+      },
+      {
+        "linha": 28,
+        "texto": "At the core of your safety responsibilities lies"
+      },
+      {
+        "linha": 29,
+        "texto": "the task of recognizing safety and health hazards."
+      },
+      {
+        "linha": 30,
+        "texto": "In order to do that, you must first understand what"
+      },
+      {
+        "linha": 31,
+        "texto": "constitutes a hazard. Extreme hazards are often"
+      },
+      {
+        "linha": 32,
+        "texto": "obvious. Our hopes are that you won’t find too many"
+      },
+      {
+        "linha": 33,
+        "texto": "of those around here."
+      },
+      {
+        "linha": 34,
+        "texto": "There are, however, more subtle hazards that"
+      },
+      {
+        "linha": 35,
+        "texto": "won’t jump up and bite you. As a result of your safety"
+      },
+      {
+        "linha": 36,
+        "texto": "training and meetings like these, some things may"
+      },
+      {
+        "linha": 37,
+        "texto": "come to mind. For example, a machine may not be"
+      },
+      {
+        "linha": 38,
+        "texto": "easy to lock out. Common practice may be to use a tag."
+      },
+      {
+        "linha": 39,
+        "texto": "This is a potential hazard and should be discussed."
+      },
+      {
+        "linha": 40,
+        "texto": "Maybe something can be changed to make it easier to"
+      },
+      {
+        "linha": 41,
+        "texto": "use a lock. Other subtle hazards include such things"
+      },
+      {
+        "linha": 42,
+        "texto": "as frayed electrical cords, a loose machine guard, a"
+      },
+      {
+        "linha": 43,
+        "texto": "cluttered aisle, or maybe something that just doesn’t"
+      },
+      {
+        "linha": 44,
+        "texto": "look right."
+      },
+      {
+        "linha": 45,
+        "texto": "Responsibility Number Two - Report Hazards"
+      },
+      {
+        "linha": 46,
+        "texto": "A big part of recognizing hazards is using your"
+      },
+      {
+        "linha": 47,
+        "texto": "instincts. Nobody knows your job as well as you"
+      },
+      {
+        "linha": 48,
+        "texto": "do, so we’re counting on you to let us know about"
+      },
+      {
+        "linha": 49,
+        "texto": "possible problems. Beyond recognizing hazards, you"
+      },
+      {
+        "linha": 50,
+        "texto": "have to correct them or report them to someone who"
+      },
+      {
+        "linha": 51,
+        "texto": "can. This too, is a judgement call. For example, if"
+      },
+      {
+        "linha": 52,
+        "texto": "something spills in your work area you can probably"
+      },
+      {
+        "linha": 53,
+        "texto": "clean it up yourself. However, if there is an unlabeled"
+      },
+      {
+        "linha": 54,
+        "texto": "chemical container and you have no idea what it is,"
+      },
+      {
+        "linha": 55,
+        "texto": "you should report it to your supervisor."
+      },
+      {
+        "linha": 56,
+        "texto": "Additional Employee Responsibilities"
+      },
+      {
+        "linha": 57,
+        "texto": "Good housekeeping is a major part of keeping"
+      },
+      {
+        "linha": 58,
+        "texto": "your work area safe. For example, you should take a"
+      },
+      {
+        "linha": 59,
+        "texto": "few minutes each day to ensure that aisles, hallways,"
+      },
+      {
+        "linha": 60,
+        "texto": "and stairways in your work area are not obstructed."
+      },
+      {
+        "linha": 61,
+        "texto": "If boxes, equipment, or anything else is left to pile"
+      },
+      {
+        "linha": 62,
+        "texto": "up, you have a tripping hazard on your hands. Those"
+      },
+      {
+        "linha": 63,
+        "texto": "obstructions could keep you from exiting the building"
+      },
+      {
+        "linha": 64,
+        "texto": "quickly and safely should you face an emergency"
+      },
+      {
+        "linha": 65,
+        "texto": "situation."
+      },
+      {
+        "linha": 66,
+        "texto": "Also watch out for spills. These can lead to slips"
+      },
+      {
+        "linha": 67,
+        "texto": "and falls. Flammable materials are another thing to"
+      },
+      {
+        "linha": 68,
+        "texto": "be aware of. Make sure they are disposed of properly."
+      },
+      {
+        "linha": 69,
+        "texto": "Keep Thinking. Even if you’re doing your job"
+      },
+      {
+        "linha": 70,
+        "texto": "safely and you are avoiding hazards, there are often"
+      },
+      {
+        "linha": 71,
+        "texto": "even better ways to work safely. If you have ideas for"
+      },
+      {
+        "linha": 72,
+        "texto": "improving the safety of your job or that of co-workers,"
+      },
+      {
+        "linha": 73,
+        "texto": "share them."
+      },
+      {
+        "linha": 74,
+        "texto": "Concluding Remarks"
+      },
+      {
+        "linha": 75,
+        "texto": "While nothing we do can completely eliminate the"
+      },
+      {
+        "linha": 76,
+        "texto": "threat of an incident, we can work together to improve"
+      },
+      {
+        "linha": 77,
+        "texto": "our odds. As I said, this must be a real team effort"
+      },
+      {
+        "linha": 78,
+        "texto": "and I’m counting on input from all of you. Let’s keep"
+      },
+      {
+        "linha": 79,
+        "texto": "communicating and continue to improve safety."
+      }
+    ]
+  },
+  "questoes": [
+    {
+      "numero": 1,
+      "texto": "De acordo com a primeira estrofe do poema, o medo do marciano origina-se no fato de que",
+      "alternativas": {
+        "A": "a aparência do homem em conflito consigo mesmo o apavora.",
+        "B": "as contradições existenciais do homem não lhe fazem sentido.",
+        "C": "o homem tinha atitudes de ameaça ao marciano.",
+        "D": "o homem e o marciano não teriam chance de travar qualquer tipo de interação.",
+        "E": "o encontro na rua foi casual, tendo o marciano se assustado com a aparência física do homem."
+      }
+    },
+    {
+      "numero": 2,
+      "texto": "Já no título do texto (ficção científica, em português), anuncia-se a possibilidade de utilizar termos correlatos a “espaço sideral”. É o que ocorre logo na 1ª linha, com o uso da palavra **marciano**.\nOutra palavra, empregada no texto, que apresenta relação com esse mesmo campo de significação, é",
+      "alternativas": {
+        "A": "impossibilidade (l. 2)",
+        "B": "anulação (l. 4)",
+        "C": "testemunho (l. 6)",
+        "D": "colóquio (l. 7)",
+        "E": "constelado (l. 8)"
+      }
+    },
+    {
+      "numero": 3,
+      "texto": "O elemento em destaque está grafado de acordo com a norma-padrão em:",
+      "alternativas": {
+        "A": "O marciano desintegrou-se **por que** era necessário.",
+        "B": "O marciano desintegrou-se **porquê**?",
+        "C": "Não se sabe **por que** o marciano se desintegrou.",
+        "D": "O marciano desintegrou-se, e não se sabe o **porque**.",
+        "E": "**Por quê** o marciano se desintegrou?"
+      }
+    },
+    {
+      "numero": 4,
+      "texto": "Num anúncio que contenha a frase “Vende-se filhotes de pedigree.”, para adequá-lo à norma-padrão, será necessário redigi-lo da seguinte forma:",
+      "alternativas": {
+        "A": "Vende-se filhotes que têm pedigree.",
+        "B": "Vende-se filhotes os quais tem pedigree.",
+        "C": "Vendem-se filhotes que tem pedigree.",
+        "D": "Vendem-se filhotes que têm pedigree.",
+        "E": "Vendem-se filhotes os quais tem pedigree."
+      }
+    },
+    {
+      "numero": 5,
+      "texto": "A forma verbal em destaque está empregada de acordo com a norma-padrão em:",
+      "alternativas": {
+        "A": "O diretor foi **trago** ao auditório para uma reunião.",
+        "B": "O aluno foi **suspendido** por três dias pela direção da escola.",
+        "C": "O réu tinha sido **isento** da culpa, quando nova prova incriminatória o condenou.",
+        "D": "A autoridade havia **extinto** a lei, quando novo crime tornou a justificar o seu uso.",
+        "E": "Pedro já tinha **pegado** os ingressos na recepção, quando soube que o espetáculo fora cancelado."
+      }
+    },
+    {
+      "numero": 6,
+      "texto": "Os alunos, em uma aula de Português, receberam como tarefa passar a frase abaixo para o plural e para o passado (pretérito perfeito e imperfeito), levando-se em conta a norma-padrão da língua.\nHá opinião contrária à do diretor.\nAcertaram a tarefa aqueles que escreveram:",
+      "alternativas": {
+        "A": "Houve opiniões contrárias às dos diretores / Havia opiniões contrárias às dos diretores.",
+        "B": "Houve opiniões contrárias à dos diretores / Haviam opiniões contrárias à dos diretores.",
+        "C": "Houveram opiniões contrárias à dos diretores / Haviam opiniões contrárias à dos diretores.",
+        "D": "Houveram opiniões contrárias às dos diretores / Haviam opiniões contrárias às dos diretores.",
+        "E": "Houveram opiniões contrárias às dos diretores / Havia opiniões contrárias às dos diretores."
+      }
+    },
+    {
+      "numero": 7,
+      "texto": "A frase **Compramos apostilas que nos serão úteis nos estudos** está reescrita de acordo com a norma-padrão em:",
+      "alternativas": {
+        "A": "Compramos apostilas cujas nos serão úteis nos estudos.",
+        "B": "Compramos apostilas as cujas nos serão úteis nos estudos.",
+        "C": "Compramos apostilas a qual nos serão úteis nos estudos.",
+        "D": "Compramos apostilas as quais nos serão úteis nos estudos.",
+        "E": "Compramos apostilas às quais nos serão úteis nos estudos."
+      }
+    },
+    {
+      "numero": 8,
+      "texto": "A palavra **a**, na língua portuguesa, pode ser grafada de três formas distintas entre si, sem que a pronúncia se altere: a, à, há. No entanto, significado e classe gramatical dessas palavras variam.\nA frase abaixo deverá sofrer algumas alterações nas palavras em destaque para adequar-se à norma-padrão.\n**A** muito tempo não vejo **a** parte da minha família **a** qual foi deixada de herança **a** fazenda **a** que todos devotavam grande afeto.\nDe acordo com a norma-padrão, a correção implicaria, respectivamente, esta sequência de palavras:",
+      "alternativas": {
+        "A": "A - a - à - há - à",
+        "B": "À - à - a - a - a",
+        "C": "Há - a - à - a - a",
+        "D": "Há - à - à - a - a",
+        "E": "Há - a - a - à - à"
+      }
+    },
+    {
+      "numero": 9,
+      "texto": "De acordo com a norma-padrão, há indeterminação do sujeito em:",
+      "alternativas": {
+        "A": "Olharam-se com cumplicidade.",
+        "B": "Barbearam-se todos antes da festa.",
+        "C": "Trata-se de resolver questões econômicas.",
+        "D": "Vendem-se artigos de qualidade naquela loja.",
+        "E": "Compra-se muita mercadoria em época de festas."
+      }
+    },
+    {
+      "numero": 10,
+      "texto": "Ao escrever frases, que deveriam estar de acordo com a norma-padrão, um funcionário se equivocou constantemente na ortografia.\nEle só **NÃO** se enganou em:",
+      "alternativas": {
+        "A": "O homem foi acusado de estuprar várias vítimas.",
+        "B": "A belesa da duquesa era realmente de se admirar.",
+        "C": "Porque o sapato deslisou na lama, a mulher foi ao chão.",
+        "D": "Sem exitar, as crianças correram para os brinquedos do parque.",
+        "E": "Sem maiores pretenções, o time venceu o jogo e se classificou para a final."
+      }
+    },
+    {
+      "numero": 11,
+      "texto": "The main purpose of the text is to",
+      "alternativas": {
+        "A": "blame supervisors and managers who cannot use equipment safely in the office.",
+        "B": "inform employees that the use of instincts is all it takes to prevent dangers at work.",
+        "C": "present OSHA to American workers who had never heard about this organization.",
+        "D": "argue that the acquisition of modern and safer equipment can prevent all job accidents.",
+        "E": "encourage the cooperation of all employees so as to prevent dangers in the workplace."
+      }
+    },
+    {
+      "numero": 12,
+      "texto": "‘Until I’m blue in the face’ in the fragment “I can stand in front of you and talk about working safely and what procedures to follow until I’m blue in the face.” (lines 1-3) is substituted, without change in meaning, by ‘until I",
+      "alternativas": {
+        "A": "dismiss you’.",
+        "B": "lose your attention’.",
+        "C": "get breathless but cheerful’.",
+        "D": "get exhausted and speechless’.",
+        "E": "become discouraged and melancholic’."
+      }
+    },
+    {
+      "numero": 13,
+      "texto": "The fragment ‘all of you have to come together on this issue, or we’re in trouble.’ (lines 18-19) is understood as a(n)",
+      "alternativas": {
+        "A": "funny joke",
+        "B": "call to action",
+        "C": "violent threat",
+        "D": "ineffective request",
+        "E": "welcome imposition"
+      }
+    },
+    {
+      "numero": 14,
+      "texto": "The expressions “Complying with” and “follow through” in the fragments “Complying with OSHA regulations isn’t always easy,” (lines 10-11) and “Then it’s up to you to follow through the task and use the equipment as you were trained.” (lines 23-24) may, respectively, be substituted, without change in meaning, by",
+      "alternativas": {
+        "A": "accepting; quit",
+        "B": "respecting; leave",
+        "C": "refusing; complete",
+        "D": "resisting; pursue",
+        "E": "obeying; conclude"
+      }
+    },
+    {
+      "numero": 15,
+      "texto": "The pronoun “those” in the sentence “Our hopes are that you won’t find too many of those around here.” (lines 32-33) refers to",
+      "alternativas": {
+        "A": "safety responsibilities (line 28)",
+        "B": "safety and health hazards (line 29)",
+        "C": "extreme hazards (line 31)",
+        "D": "our hopes (line 32)",
+        "E": "more subtle hazards (line 34)"
+      }
+    },
+    {
+      "numero": 16,
+      "texto": "According to the text, employees have several safety responsibilities at work, **EXCEPT**",
+      "alternativas": {
+        "A": "understanding what constitutes a hazard.",
+        "B": "using their instincts to help prevent risks.",
+        "C": "avoiding obstructed spaces in the work area.",
+        "D": "eliminating the use of all flammable materials.",
+        "E": "correcting dangers or reporting on them to have them solved."
+      }
+    },
+    {
+      "numero": 17,
+      "texto": "The modal auxiliary in **boldface** conveys the idea of obligation in the fragment:",
+      "alternativas": {
+        "A": "“Some of you **may** be familiar with OSHA” (line 7)",
+        "B": "“we **can** do it.” (line 11)",
+        "C": "“and **will** do what is necessary to prevent you from being injured.” (lines 14-15)",
+        "D": "“you **must** first understand what constitutes a hazard.” (lines 30-31)",
+        "E": "“Those obstructions **could** keep you from exiting the building quickly and safely” (lines 62-64)"
+      }
+    },
+    {
+      "numero": 18,
+      "texto": "Based on the meanings in the text, it is clear that",
+      "alternativas": {
+        "A": "“sole” (line 9) and **only** express similar ideas.",
+        "B": "“injured” (line 15) and **hurt** are antonyms.",
+        "C": "“ensure” (line 21) and **guarantee** express contradictory ideas.",
+        "D": "“subtle” (line 41) and **obvious** are synonyms.",
+        "E": "“odds” (line 77) and **probabilities** do not have equivalent meanings."
+      }
+    },
+    {
+      "numero": 19,
+      "texto": "The expression in **boldface** introduces the idea of consequence in the fragment:",
+      "alternativas": {
+        "A": "“**Yet**, complying with regulations is not the real reason for working safely.” (lines 12-13)",
+        "B": "“**In order to** do that, you must first understand what constitutes a hazard.” (lines 30-31)",
+        "C": "“**As a result of** your safety training and meetings like these, some things may come to mind.” (lines 35-37)",
+        "D": "“**However**, if there is an unlabeled chemical container and you have no idea what it is,” (lines 53-54)",
+        "E": "“**While** nothing we do can completely eliminate the threat of an incident,” (lines 75-76)"
+      }
+    },
+    {
+      "numero": 20,
+      "texto": "According to the text, it is clear that the author",
+      "alternativas": {
+        "A": "believes that labor risks cannot be reduced by team efforts and commitment.",
+        "B": "expects to be kept informed of potential situations that may be dangerous.",
+        "C": "considers the cooperation of workers an irrelevant measure to improve safety at work.",
+        "D": "defends that corporate management is accountable for all issues regarding safety at work.",
+        "E": "feels that co-workers’ suggestions are useless in identifying hazards in the work environment."
+      }
+    },
+    {
+      "numero": 21,
+      "texto": "Um sistema dinâmico foi modelado segundo a equação diferencial a seguir, na qual a função forçante é a tensão u(t) e a variável independente é a intensidade de corrente i(t).\nRC d²i/dt² + L di/dt + Ri = LC d²u/dt² + u\nA função de transferência do sistema elétrico é",
+      "alternativas": {
+        "A": "G(s) = I(s)/U(s) = (LCs² + 1)/(RCs² + Ls + R)",
+        "B": "G(s) = I(s)/U(s) = (RCs² + 1)/(LCs² + Rs + R)",
+        "C": "G(s) = I(s)/U(s) = (LCs² + 1)/(LCs² + Rs + R)",
+        "D": "G(s) = I(s)/U(s) = (RCs² + 1)/(RCs² + Ls + R)",
+        "E": "G(s) = I(s)/U(s) = (LCs² + 1)/(RCs² + Rs + 1)"
+      }
+    },
+    {
+      "numero": 22,
+      "texto": "O planejamento de sistemas de automação para uma empresa envolve, comumente, a escolha de suportes de transmissão de dados entre as redes. Em muitas situações, a solução desse problema ocorre pela utilização de guias físicos que asseguram a manutenção de uma conexão direta e permanente, como a que se obtém com o aproveitamento da rede telefônica.\nA utilização de tais guias físicos",
+      "alternativas": {
+        "A": "só é possível para sinais analógicos.",
+        "B": "só é possível para sinais digitais.",
+        "C": "em condições normais, dispensa, durante o funcionamento, a necessidade de amplificação ou regeneração de sinais.",
+        "D": "torna-se adequada como solução somente para pequenas distâncias.",
+        "E": "sempre representa custos elevados na sua manutenção."
+      }
+    },
+    {
+      "numero": 23,
+      "texto": "A modelagem matemática de sistemas físicos geralmente não é uma tarefa fácil.\nUm dos desafios que o engenheiro enfrenta para atingir esse objetivo é",
+      "alternativas": {
+        "A": "incluir no modelo alguns elementos reais.",
+        "B": "impedir mudanças nos parâmetros já existentes no modelo.",
+        "C": "utilizar o modelo somente em situações de perfeita correspondência com a realidade.",
+        "D": "tornar a representação matemática acessível ao usuário.",
+        "E": "adotar o uso de ferramentas e procedimentos adequados ao sistema."
+      }
+    },
+    {
+      "numero": 24,
+      "texto": "Atualmente, muitos sistemas têm sido desenvolvidos na parte física do processo de automação industrial, destacando-se a transmissão de informação para controle das operações. As redes fazem a comunicação entre diferentes setores com o objetivo de trocar informações.\nAs chamadas redes de chão de fábrica",
+      "alternativas": {
+        "A": "dificultam o processo de manutenção.",
+        "B": "aumentam os custos do projeto e da instalação.",
+        "C": "ampliam a troca de informações entre os fornecedores.",
+        "D": "perdem eficiência quanto ao uso dos recursos computacionais.",
+        "E": "reduzem a velocidade e a agilidade no acesso às informações do processo."
+      }
+    },
+    {
+      "numero": 25,
+      "texto": "A maioria das empresas procura, atualmente, otimizar a conectividade de suas redes através da automação baseada em soluções da tecnologia da informação. Já é comum a interligação de controladores e de outros dispositivos com tendência aos barramentos de campo, que serão gradualmente integrados a outros sistemas de automação.\nTendo em vista a necessidade crescente de segurança no sistema de automação, os usuários podem assumir alguns cuidados, como",
+      "alternativas": {
+        "A": "promover mudança radical dos sistemas existentes.",
+        "B": "promover investimentos no controle do envio de mensagens.",
+        "C": "adotar senhas de segurança para evitar violações.",
+        "D": "reduzir o uso de operações on-line.",
+        "E": "evitar a comunicação entre os sistemas existentes."
+      }
+    },
+    {
+      "numero": 26,
+      "texto": "O Controlador Lógico Programável (CLP) é definido como dispositivo capaz de armazenar instruções destinadas a sistemas automatizados.\nÉ uma característica do CLP",
+      "alternativas": {
+        "A": "ser inadequado às funções de controle.",
+        "B": "possuir grande limitação na realização de cálculos.",
+        "C": "possuir recursos para comunicação em rede.",
+        "D": "não possuir unidade central de processamento.",
+        "E": "não ser recomendável na manipulação de dados."
+      }
+    },
+    {
+      "numero": 27,
+      "texto": "Um sistema de controle opera com um sensor eletromagnético não linear que converte uma intensidade de corrente i em força F. A função não linear que converte corrente (A) em força (N) é dada por F(i) = 4i³ − 6i² + 2i. Precisando linearizar essa função no ponto nominal de corrente i=1, obtém-se para esse ponto de operação a função linear FL(i) = A + Bi.\nOs valores de A e B, respectivamente, são",
+      "alternativas": {
+        "A": "2 e 2",
+        "B": "4 e −2",
+        "C": "−2 e 4",
+        "D": "2 e −2",
+        "E": "−2 e 2"
+      }
+    },
+    {
+      "numero": 28,
+      "texto": "Um sistema dinâmico, utilizado para controle de uma rede automatizada, forneceu dados processados ao longo do tempo e que permitiram a construção do quadro abaixo.\n[FIGURA]\n1 3 2 0\n3 1 0 2\n2 3 0 1\n0 2 1 3\nA partir dos dados assinalados, mantendo-se a mesma disposição, construiu-se uma matriz M.\nO valor do determinante associado à matriz M é",
+      "alternativas": {
+        "A": "42",
+        "B": "44",
+        "C": "46",
+        "D": "48",
+        "E": "50"
+      }
+    },
+    {
+      "numero": 29,
+      "texto": "O projeto de um sistema de controle envolve um sinal eletromagnético que se propaga, em função do tempo, de acordo com a equação diferencial linear ẍ = x, sendo x(0) = 0 e ẋ(0) = 2, onde ẋ = dx/dt e ẍ = d²x/dt².\nA solução dessa equação, válida unicamente para t ≥ 0, é expressa por",
+      "alternativas": {
+        "A": "x²/2 + 4x",
+        "B": "x³/6 + 2x",
+        "C": "x³/4 + x",
+        "D": "x³/3 + 3x",
+        "E": "x³/6 + x"
+      }
+    },
+    {
+      "numero": 30,
+      "texto": "O filtro passa-baixas é o nome comum dado a um circuito eletrônico que permite a passagem de baixas frequências e atenua a amplitude das frequências maiores do que a frequência de corte. Ele consiste em um circuito eletrônico simples dotado de um resistor em série e em um capacitor paralelo com a carga. A frequência de corte é determinada pela escolha da resistência e da capacitância.\nAdmitindo uma resistência R = 1.000/3 Ω, uma capacitância C = 50 μF e π = 3, o valor da frequência de corte, em hertz, é",
+      "alternativas": {
+        "A": "10",
+        "B": "20",
+        "C": "30",
+        "D": "40",
+        "E": "50"
+      }
+    },
+    {
+      "numero": 31,
+      "texto": "Um circuito elétrico tem uma função de transferência dada por G(s) = 10/(K + s(s+1)).\nPara que o sistema seja estável, é necessário e suficiente que",
+      "alternativas": {
+        "A": "K > 4",
+        "B": "K < 4",
+        "C": "K > 3",
+        "D": "K < 0",
+        "E": "K > 0"
+      }
+    },
+    {
+      "numero": 32,
+      "texto": "Um sistema de controle utiliza um capacitor de capacitância 1,0 μF, inicialmente neutro. Ele é ligado a uma fonte de tensão constante até carregar-se completamente. A seguir, verifica-se que, descarregando-o através de um resistor, o calor desenvolvido equivale a 0,125 J.\nNessa situação, o valor da tensão, em volts, à qual submete-se o capacitor é",
+      "alternativas": {
+        "A": "500",
+        "B": "400",
+        "C": "300",
+        "D": "200",
+        "E": "100"
+      }
+    },
+    {
+      "numero": 33,
+      "texto": "A análise de sistemas de controle de automação envolve conhecimentos sobre o funcionamento de seus componentes eletrônicos. A esse respeito são feitas as afirmativas:\nI – Ao se aplicar um pulso positivo à porta (gate) de um SCR, este continua conduzindo, mesmo que o sinal de disparo seja retirado, e assim permanece enquanto houver uma corrente mínima circulando entre anodo e catodo, chamada corrente de manutenção.\nII – O IGBT é um componente eletrônico cujo controle de condução entre o coletor e o emissor é feito por tensão ao invés de corrente.\nIII – Um TRIAC é um elemento bidirecional, ou seja, pode conduzir nos dois semiciclos de uma senoide.\nEstá correto o que se afirma em",
+      "alternativas": {
+        "A": "II, apenas.",
+        "B": "III, apenas.",
+        "C": "I e II, apenas.",
+        "D": "I e III, apenas.",
+        "E": "I, II e III."
+      }
+    },
+    {
+      "numero": 34,
+      "texto": "O controlador frequentemente utilizado em sistemas de controle em malha fechada é o",
+      "alternativas": {
+        "A": "tacômetro",
+        "B": "proporcional-integral-derivativo (PID)",
+        "C": "filtro passa-altas",
+        "D": "giroscópio",
+        "E": "acelerômetro"
+      }
+    },
+    {
+      "numero": 35,
+      "texto": "Considere as afirmativas abaixo que se referem às dificuldades que o uso de ondas de rádio em alta frequência, como alternativa aos cabos coaxiais ou fibras óticas, apresentam no processo de transmissão de dados entre redes de computadores conectados aos sistemas de automação.\nI – O uso de ondas de rádio em alta frequência depende de regulamentação junto aos órgãos públicos.\nII – O uso de ondas de rádio em alta frequência gera problemas de autenticação junto aos usuários.\nIII – O uso de ondas de rádio em alta frequência está sujeito à ocorrência de interferência entre os componentes do sistema.\nIV – O uso de ondas de rádio em alta frequência impossibilita a existência de unidades transceptoras móveis.\nEstá correto **APENAS** o que se afirma em",
+      "alternativas": {
+        "A": "I e III",
+        "B": "I e IV",
+        "C": "II e IV",
+        "D": "I, II e III",
+        "E": "II, III e IV"
+      }
+    },
+    {
+      "numero": 36,
+      "texto": "Um projeto de automação utiliza um sistema hidráulico que opera com resfriamento de água. A água circula através de uma bomba que a retira de um poço, à razão de 7,5 litros por segundo. O engenheiro identificou que o poço possui 10 metros de profundidade e que o rendimento da bomba é de 80%.\nDados:\nMassa específica da água = 1,0 kg/L\nAceleração da gravidade = 10 m/s²\n1,0 HP = 3/4 kw\nA potência mecânica, em HP, necessária e suficiente ao sistema hidráulico, atendendo às condições dadas, é",
+      "alternativas": {
+        "A": "0,50",
+        "B": "0,75",
+        "C": "1,00",
+        "D": "1,25",
+        "E": "1,50"
+      }
+    },
+    {
+      "numero": 37,
+      "texto": "A necessidade de utilizar Controladores Lógicos Programáveis (CLP) em linguagem Ladder para controle e operação de sistemas automatizados prevê a utilização de elemento temporizador.\nA esse respeito, observe as afirmativas a seguir.\nI – O temporizador deve ser do tipo não retentivo, isto é, se a energização for perdida, o valor acumulado é zerado.\nII – O temporizador deve possuir uma entrada que, ao se energizar, habilita o acúmulo do tempo decorrido.\nIII – O temporizador deve possuir uma saída que será energizada quando o valor acumulado for igual ao preestabelecido, e todas as outras condições de funcionamento do elemento estiverem satisfeitas.\nEstá correto o que se afirma em",
+      "alternativas": {
+        "A": "I, apenas.",
+        "B": "I e II, apenas.",
+        "C": "I e III, apenas.",
+        "D": "II e III, apenas.",
+        "E": "I, II e III."
+      }
+    },
+    {
+      "numero": 38,
+      "texto": "A topologia física de rede com fibras óticas mais adequada para prever a redundância de rotas de comunicação entre dois pontos de comunicação nos sistemas elétricos é a",
+      "alternativas": {
+        "A": "mista",
+        "B": "anel",
+        "C": "estrela",
+        "D": "barra",
+        "E": "ponto a ponto"
+      }
+    },
+    {
+      "numero": 39,
+      "texto": "A rede PROFIBUS é uma das redes mais utilizadas em ambientes industriais.\nObserve as afirmações a seguir referentes à rede PROFIBUS.\nI – A rede PROFIBUS é baseada em padrões reconhecidos internacionalmente, sendo sua arquitetura de protocolo orientada ao modelo de referência OSI (Open System Interconnection), conforme o padrão internacional ISO 7498.\nII – A rede PROFIBUS-DP permite sistemas mono e multimestre oferecendo um alto grau de flexibilidade na configuração do sistema, com até 256 dispositivos (mestres ou escravos) podendo ser ligados a um barramento, e sua configuração consiste na definição do número de estações, dos endereços das estações e de seus I/O, do formato dos dados de I/O, do formato das mensagens de diagnósticos e os parâmetros de barramento.\nIII – Cada sistema de PROFIBUS-DP pode conter três tipos de dispositivos diferentes: (a) Classe-1 DP MASTER é um controlador central que troca informação com as estações descentralizadas dentro de um ciclo de mensagem especificado; (b) Classe-2 DP MASTER são terminais, dispositivos ou painéis de operação utilizados para configuração do sistema DP e também para a manutenção e diagnóstico do barramento ou de seus dispositivos; (c) DP SLAVE é um dispositivo periférico que coleta informações de entrada e envia informações de saída ao controlador.\nEstá correto o que se afirma em",
+      "alternativas": {
+        "A": "I, apenas.",
+        "B": "II, apenas.",
+        "C": "I e III, apenas.",
+        "D": "II e III, apenas.",
+        "E": "I, II e III."
+      }
+    },
+    {
+      "numero": 40,
+      "texto": "Sistemas controladores pneumáticos e hidráulicos têm larga aplicação na automação industrial. Considere as afirmativas a seguir, que comparam os dois tipos de sistemas controladores.\nI – O ar não tem propriedades lubrificantes e sempre contém vapor d’agua, enquanto que o óleo é lubrificante e permite transferir calor gerado no sistema para um trocador de calor conveniente.\nII – As potências de saída dos sistemas pneumáticos são consideravelmente superiores às dos sistemas hidráulicos.\nIII – A precisão dos atuadores pneumáticos é deficiente nas baixas velocidades, enquanto que a precisão dos atuadores hidráulicos é satisfatória em todas as velocidades.\nEstá correto o que se afirma em",
+      "alternativas": {
+        "A": "I, apenas.",
+        "B": "II, apenas.",
+        "C": "I e III, apenas.",
+        "D": "II e III, apenas.",
+        "E": "I, II e III."
+      }
+    },
+    {
+      "numero": 41,
+      "texto": "[FIGURA]\nO diagrama de fasores acima corresponde a uma instalação elétrica de um centro de operações para supervisão e controle com as suas cargas elétricas ligadas em triângulo aterrado, com as correntes de linha equilibradas apresentando valor de 5 A, e a tensão de linha, valor de 374 V.\nA potência elétrica ativa na fase CN para essa instalação é:\nDados:\n√3 = 1,7\nCos 15° = 0,96\nCos 30° = 0,86\nCos 45° = 0,70\nCos 60° = 0,50\nCos 75° = 0,25",
+      "alternativas": {
+        "A": "770 W",
+        "B": "960 W",
+        "C": "1.870 W",
+        "D": "2.140 W",
+        "E": "2.860 W"
+      }
+    },
+    {
+      "numero": 42,
+      "texto": "[FIGURA]\nA figura representa um bipolo alimentado com tensão, em volt, dada por v(t) = 100√2 cos(100t − 30°).\nO fasor da corrente no bipolo é\nOBS: Utilize, no cálculo, aproximações com uma casa decimal.",
+      "alternativas": {
+        "A": "20∠45° A",
+        "B": "45∠30° A",
+        "C": "50∠75° A",
+        "D": "65∠25° A",
+        "E": "70∠15° A"
+      }
+    },
+    {
+      "numero": 43,
+      "texto": "[FIGURA]\nA figura mostra como é possível medir a potência reativa de uma carga em sistemas trifásicos utilizando-se wattímetros.\nEssa possibilidade só se concretiza se sua bobina de potencial (Bp) for alimentada com tensão defasada, referente à bobina de corrente, em relação à tensão aplicada à carga, de",
+      "alternativas": {
+        "A": "240°",
+        "B": "150°",
+        "C": "120°",
+        "D": "90°",
+        "E": "60°"
+      }
+    },
+    {
+      "numero": 44,
+      "texto": "Uma bobina é equivalente a uma resistência associada em série com uma indutância. Quando se aplica uma tensão contínua de valor 20 Volts, a bobina consome 5 A. Quando se aplica uma tensão alternada de valor 10 Volts sob frequência de 50 Hz, a bobina absorve uma corrente alternada de 2 A.\nO valor, em Ohms, da reatância indutiva dessa bobina é",
+      "alternativas": {
+        "A": "3",
+        "B": "5",
+        "C": "7",
+        "D": "9",
+        "E": "10"
+      }
+    },
+    {
+      "numero": 45,
+      "texto": "Três cargas equilibradas, formadas por impedâncias iguais de valor 6∠−30° ohms, estão ligadas em triângulo a um sistema elétrico trifásico, ABC, com tensão de linha igual a 204 V.\nA corrente de linha resultante no circuito equivalente com as cargas ligadas em estrela e o ângulo de fase da tensão igual a 120º é\nDado: √3 = 1,7",
+      "alternativas": {
+        "A": "100∠−30°",
+        "B": "60∠150°",
+        "C": "30∠−90°",
+        "D": "20∠45°",
+        "E": "10∠−120°"
+      }
+    },
+    {
+      "numero": 46,
+      "texto": "Um filtro é uma estrutura capaz de atenuar ou rejeitar certa faixa de frequência de um sinal, permitindo a passagem das demais frequências, e tem, entre outras, inúmeras aplicações em engenharia elétrica, eletrônica e de telecomunicações.\nUma vantagem dos filtros ativos, construídos usando-se amplificadores operacionais, é que tais filtros",
+      "alternativas": {
+        "A": "necessitam de fonte de alimentação CC.",
+        "B": "eliminam o uso de indutores.",
+        "C": "dependem da resposta de frequência do amplificador operacional usado.",
+        "D": "são largamente associados aos inversores com retificadores controlados de silício (SCR) usados em linhas de transmissão de corrente contínua ou em qualquer outro sistema envolvendo alta potência.",
+        "E": "são usados apenas em filtros passa-baixa e passa-alta."
+      }
+    },
+    {
+      "numero": 47,
+      "texto": "[FIGURA]\nO circuito acima é composto de dois amplificadores operacionais ideais e idênticos, cujas fontes de tensão simétricas de alimentação não foram representadas no circuito. Dois resistores de valor R e dois capacitores de valor C, também ideais, foram acrescentados para compor o circuito.\nQual a função matemática que o circuito representa?",
+      "alternativas": {
+        "A": "V0(t) = RC d²V1(t)/dt²",
+        "B": "V0(t) = (RC)² d²V1(t)/dt²",
+        "C": "V0(t) = RC ∫₀ᵗ V1(t)dt",
+        "D": "V0(t) = (1/RC)² ∫₀ᵗ ∫₀ᵗ V1(t)dt²",
+        "E": "V0(t) = -(1/RC) ∫₀ᵗ V1(t)dt"
+      }
+    },
+    {
+      "numero": 48,
+      "texto": "[FIGURA]\nO circuito mostrado na figura é composto de um amplificador operacional (OP), com alto ganho de tensão, devidamente polarizado, e sua saída aciona um diodo emissor de luz (LED). O resistor R limita a corrente máxima permitida no LED.\nSabendo-se que a entrada “Vi” do operacional recebe uma tensão senoidal de valor de pico igual a 30 V, qual é o nível, em volts, dessa tensão necessário para acender o LED?",
+      "alternativas": {
+        "A": "igual a −30",
+        "B": "maior que 2 e menor que 4",
+        "C": "maior que −10 e menor que 1",
+        "D": "igual a 5",
+        "E": "maior que 7,5"
+      }
+    },
+    {
+      "numero": 49,
+      "texto": "[FIGURA]\nO circuito da figura é um controlador de intensidade luminosa, na qual uma lâmpada incandescente é usada como carga. Para realizar essa função, usam-se dispositivos eletrônicos conhecidos como Triac e Diac, representados na mesma figura. O circuito de controle é feito através de uma malha defasadora RC, com R variável, que atrasa a tensão no capacitor em relação à tensão da rede de alimentação.\nNesses termos, o Triac é disparado",
+      "alternativas": {
+        "A": "independentemente do Diac, que serve apenas como proteção de Gate.",
+        "B": "como um SCR, isto é, apenas quando estiver alimentado pelo ciclo positivo da senoide de alimentação e com um sinal positivo em Gate.",
+        "C": "sempre em um ângulo de 90°, e com nível negativo, forçado pela presença do capacitor C de valor fixo da malha defasadora.",
+        "D": "sempre em um ângulo maior que 180°, forçado pela presença do capacitor C de valor fixo da malha defasadora.",
+        "E": "pelo Diac, quando submetido à tensão igual ou superior à de breakover, podendo ocorrer nos dois semiciclos da tensão senoidal da alimentação, descarregando o capacitor no Gate do Triac."
+      }
+    },
+    {
+      "numero": 50,
+      "texto": "[FIGURA]\nO circuito eletrônico digital acima representa um contador binário e é construído usando-se 4 J-K flip-flops (FF 0,1, 2 e 3), tipo T (entradas J e K ligadas a “1” lógico). Quando a entrada clear recebe um pulso “0”, leva a “0” todas as saídas Q dos flip-flops do circuito. Um trem de pulsos, representado no circuito, excita a entrada Clock do primeiro flip-flop, e, a cada descida do pulso de Clock, o flip-flop muda de estado.\nCom base no circuito e nas considerações acima, identifica-se que o circuito representa um contador módulo",
+      "alternativas": {
+        "A": "16",
+        "B": "10",
+        "C": "8",
+        "D": "6",
+        "E": "4"
+      }
+    },
+    {
+      "numero": 51,
+      "texto": "[FIGURA]\nO circuito eletrônico digital da figura é um multiplex com canais de informação I0, I1, I2 e I3, variáveis de seleção X e Y, e saída multiplexada S.\nA seguir, vê-se um quadro com os valores das variáveis X e Y e cinco possíveis saídas.\nSaída multiplexada\nX Y | Saída 1 | Saída 2 | Saída 3 | Saída 4 | Saída 5\n0 0 | I3 | I0 | I1 | I0 | I1\n0 1 | I2 | I1 | I3 | I2 | I2\n1 0 | I1 | I2 | I2 | I3 | I3\n1 1 | I0 | I3 | I0 | I1 | I0\nA representação da Saída Multiplexada S é a saída",
+      "alternativas": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "5"
+      }
+    },
+    {
+      "numero": 52,
+      "texto": "Níveis lógicos: 0V (“0” lógico); -5V (“1” lógico). Lógica Negativa.\n[FIGURA]\nO circuito eletrônico digital acima, composto de diodos ideais, representa uma porta lógica de duas entradas X e Y e uma saída Z. Conforme mostrado na figura, a lógica que é usada é a lógica negativa, na qual o nível de tensão para “0” lógico vale 0V e para “1” lógico vale −5V. A tabela a seguir relaciona os valores das entradas X e Y com possíveis valores de saída.\nSaída Z\nX Y | Saída 1 | Saída 2 | Saída 3 | Saída 4 | Saída 5\n0 0 | −5 | 0 | −5 | 0 | 0\n0 −5 | 0 | −5 | 0 | 0 | −5\n−5 0 | 0 | −5 | −5 | 0 | −5\n−5 −5 | 0 | −5 | 0 | −5 | 0\nA saída que corresponde à saída Z do circuito é a",
+      "alternativas": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "5"
+      }
+    },
+    {
+      "numero": 53,
+      "texto": "O acionador CA de frequência variável, representado no diagrama abaixo, é usado para controlar a velocidade de um motor de indução. A velocidade do motor de indução é proporcional à frequência aplicada, e, consequentemente, o controle da velocidade corresponde ao controle de frequência. Os componentes responsáveis pelo chaveamento do retificador são diodos retificadores de silício, e o inversor é construído usando-se tiristores, além do uso de elementos passivos de circuito. Todos os componentes do circuito são ideais.\n[FIGURA]\nAssim, a função do inversor e a função do filtro localizado entre o inversor e o motor, representados no diagrama, são, respectivamente,",
+      "alternativas": {
+        "A": "converter corrente alternada em contínua e minimizar o fator de ondulação.",
+        "B": "converter corrente contínua em alternada, puramente senoidal, e minimizar o fator de ondulação, deixando o controle de velocidade mais suave.",
+        "C": "converter a tensão contínua em alternada não senoidal com frequência variável em função do ângulo de disparo dos tiristores que compõem o circuito do inversor e minimizar a ação dos harmônicos existentes na tensão não senoidal gerada pelo inversor.",
+        "D": "inverter a fase da tensão de alimentação a cada ciclo e eliminar todos os harmônicos da tensão gerados pelo inversor.",
+        "E": "controlar o valor eficaz da tensão senoidal entregue ao motor e gerar harmônicos necessários ao funcionamento do motor."
+      }
+    },
+    {
+      "numero": 54,
+      "texto": "Os métodos usados para preparar adequadamente a função de transferência de um sistema, visando à determinação de seus polos e zeros, constitui poderoso ferramental matemático para o estudo da estabilidade de sistemas elétricos e eletrônicos.\nDentro desse contexto, sabendo-se que um dado sistema apresenta a seguinte função de transferência\nG(s) = 10(s+3) / [(s+5)(s+2+j4)(s+2−j4)(s+8+j8)(s+8−j8)]\nquais os valores de seus polos?",
+      "alternativas": {
+        "A": "−3; −5; −2−j4, −2+j4; −8−j8 e −8+j8",
+        "B": "−3; −2−j4, −2+j4; −8−j8 e −8+j8",
+        "C": "3; 5; 2−j4, 2+j4; 8−j8 e 8+j8",
+        "D": "−5; −2−j4, −2+j4; −8−j8 e −8+j8",
+        "E": "5; 2−j4, 2+j4; 8−j8 e 8+j8"
+      }
+    },
+    {
+      "numero": 55,
+      "texto": "Com o objetivo de facilitar o cálculo da função de transferência de um sistema complexo, é comum representá-lo pelo seu diagrama em blocos. Com base em seu diagrama original, é possível reorganizar ou rearranjar esses blocos obedecendo a regras específicas denominadas álgebra de blocos. Dessa forma, comparando-se as equações correspondentes, podem ser criados diagramas equivalentes.\nO par que representa os diagramas em blocos original e equivalente é",
+      "alternativas": {
+        "A": "[FIGURA]",
+        "B": "[FIGURA]",
+        "C": "[FIGURA]",
+        "D": "[FIGURA]",
+        "E": "[FIGURA]"
+      }
+    },
+    {
+      "numero": 56,
+      "texto": "Um projeto de automação desenvolvido para uma empresa em fase de crescimento necessitou instalar conversores DC-DC conforme a figura abaixo, que, nesse caso, é denominada “boost converter”.\n[FIGURA]\nA função do indutor L nesses conversores é:",
+      "alternativas": {
+        "A": "proteger o diodo D",
+        "B": "proteger a fonte de tensão Vi",
+        "C": "proteger o dispositivo de chaveamento S",
+        "D": "armazenar energia de modo a obter Vo>Vi",
+        "E": "armazenar energia de modo a obter Vi>Vo"
+      }
+    },
+    {
+      "numero": 57,
+      "texto": "Um controlador autoprogramável (CLP) é um computador desenvolvido para desempenhar funções de controle de diversos níveis de complexidade.\nOs CLP apresentam diversas características. **NÃO** é uma dessas características:",
+      "alternativas": {
+        "A": "os status dos dispositivos de saída, após a execução de uma rotina, são atualizados pelo processador por meio dos Circuitos/Módulos de Entrada/Saída.",
+        "B": "os status dos dispositivos de entrada são armazenados na CPU para serem processados pelo Programa de Aplicação.",
+        "C": "a CPU compreende o processador, o sistema de memória e os circuitos auxiliares de controle.",
+        "D": "a CPU executa a leitura dos status (condições) dos dispositivos de entrada.",
+        "E": "a fonte de alimentação é responsável por fornecer tensão a CPU e aos Circuitos/Módulos de Entrada/Saída."
+      }
+    },
+    {
+      "numero": 58,
+      "texto": "Nas instalações industriais, devido à presença de elementos não lineares como tiristores, é comum o aparecimento de componentes harmônicos na rede AC.\nQual a providência que poderá ser tomada para minimizar os efeitos desses componentes?",
+      "alternativas": {
+        "A": "Blindar toda a fiação da rede.",
+        "B": "Utilizar varistores entre os dispositivos não lineares e a rede.",
+        "C": "Utilizar varistores entre os terminais da rede.",
+        "D": "Utilizar filtros passa-baixas entre os dispositivos não lineares e a rede.",
+        "E": "Utilizar filtros passa-altas entre os dispositivos não lineares e a rede."
+      }
+    },
+    {
+      "numero": 59,
+      "texto": "Com o objetivo de exercer o controle e a supervisão de plantas industriais, é frequente a utilização do sistema SCADA (supervisory control and data acquisition). O seu uso permite acesso a informações sobre o estado atual do sistema através de recursos que podem ser visíveis na tela dos computadores.\nOutra característica importante no software, utilizada no sistema, é a",
+      "alternativas": {
+        "A": "possibilidade de os operadores alterarem valores de set points do sistema pelo teclado ou pelo mouse.",
+        "B": "falta de uma interface homem-máquina.",
+        "C": "existência de alarmes sobre alterações do processo.",
+        "D": "presença de cálculos de grande complexidade só resolvidos com uso de computadores.",
+        "E": "obtenção de informações sobre as questões pessoais dos funcionários."
+      }
+    },
+    {
+      "numero": 60,
+      "texto": "O sistema de automação de uma indústria prevê uma operação com sinais que se propagam com o comprimento de onda de 6000 angstrons e na velocidade da luz, que é de 300.000 km/s.\nTendo em vista a necessidade de utilização de sistemas sensores capazes de decodificar esses sinais, a frequência de recepção, em hertz, é",
+      "alternativas": {
+        "A": "2 x 10¹⁴",
+        "B": "4 x 10¹⁴",
+        "C": "5 x 10¹⁴",
+        "D": "7 x 10¹⁴",
+        "E": "8 x 10¹⁴"
+      }
+    },
+    {
+      "numero": 61,
+      "texto": "Os componentes conseguirem comunicar-se corretamente constitui um importante fator no projeto de uma rede de comunicação. A segurança de um sistema de automação depende de circuitos analógicos como o da figura abaixo, conectado a um amplificador.\n[FIGURA]\nNessas condições, o circuito desempenha a função de",
+      "alternativas": {
+        "A": "filtro passa-alta",
+        "B": "filtro passa-baixa",
+        "C": "controlador PID",
+        "D": "controlador PI",
+        "E": "controlador P"
+      }
+    },
+    {
+      "numero": 62,
+      "texto": "Os sistemas de controle envolvem componentes de diferentes tipos. Na engenharia de controle é comum representar esses componentes por modelos matemáticos. A respeito desses modelos, observe as afirmativas a seguir.\nI - As relações entre entrada-saída de muitos componentes não lineares deverão ser linearizadas em torno dos pontos de operação, para limitar a faixa de variáveis.\nII - O modelo matemático deve representar os aspectos essenciais de um componente físico.\nIII - As previsões do comportamento do sistema, baseadas no modelo matemático, devem ser razoavelmente precisas.\nEstá correto o que se afirma em",
+      "alternativas": {
+        "A": "I , apenas.",
+        "B": "II, apenas.",
+        "C": "I e III, apenas.",
+        "D": "II e III, apenas.",
+        "E": "I, II e III."
+      }
+    },
+    {
+      "numero": 63,
+      "texto": "O projeto de automação de uma empresa especificou elementos de controle com mais de uma entrada, produzindo componentes de erro em estado estacionário em situações como a do sistema a seguir.\n[FIGURA]\nPodemos afirmar que o valor da componente do erro, nesse caso, é:",
+      "alternativas": {
+        "A": "−1/1000",
+        "B": "−2/1000",
+        "C": "−3/1000",
+        "D": "−4/1000",
+        "E": "−5/1000"
+      }
+    },
+    {
+      "numero": 64,
+      "texto": "O engenheiro responsável por sistemas de automação deve atender às especificações das tarefas a serem realizadas. Alguns desses fatores devem ser interpretados através de modelos matemáticos.\nUm fator que **NÃO** está associado a interpretações através de modelos matemáticos é o(a)",
+      "alternativas": {
+        "A": "frequência de entrada da rede",
+        "B": "amortecimento do sistema",
+        "C": "velocidade de resposta",
+        "D": "precisão do estado estacionário",
+        "E": "confiabilidade"
+      }
+    },
+    {
+      "numero": 65,
+      "texto": "Com relação aos sistemas automatizados, observe as afirmações a seguir.\nI - A linguagem verbal no desenvolvimento de projetos automatizados é muito indicada, pois pode gerar várias interpretações, enriquecendo a comunicação.\nII - As representações gráficas não são as mais indicadas devido ao elevado grau de dificuldade em sua compreensão.\nIII - Uma das maiores dificuldades do desenvolvimento de Sistemas Automatizados é o fornecimento de informações de modo claro e conciso aos projetistas.\nEstá correto o que se afirma em",
+      "alternativas": {
+        "A": "II, apenas.",
+        "B": "III, apenas.",
+        "C": "I e II, apenas.",
+        "D": "I e III, apenas.",
+        "E": "I, II e III."
+      }
+    },
+    {
+      "numero": 66,
+      "texto": "A programação de controladores de processos de automação em um ambiente industrial utiliza um sinal digital de 100 kHz de frequência aplicado à entrada do sistema abaixo.\n[FIGURA]\nNessas condições, a frequência do sinal de saída, em kHz, é",
+      "alternativas": {
+        "A": "0",
+        "B": "10",
+        "C": "25",
+        "D": "50",
+        "E": "100"
+      }
+    },
+    {
+      "numero": 67,
+      "texto": "A análise de um projeto de automação indicou a presença do circuito ilustrado como elemento auxiliar, alimentado por corrente contínua.\n[FIGURA]\nSe a resistência R mede 4,0 Ω, o amperímetro A1 indica 2A, a capacitância é de 2,0 μF e o capacitor já se encontra totalmente carregado, a indicação no amperímetro A2 e a carga armazenada no capacitor são, respectivamente,",
+      "alternativas": {
+        "A": "0 A e 10 μC",
+        "B": "0 A e 16 μC",
+        "C": "0,5 A e 10 μC",
+        "D": "0,5 A e 16 μC",
+        "E": "2 A e 10 μC"
+      }
+    },
+    {
+      "numero": 68,
+      "texto": "O controle do processo de automação de uma indústria utiliza o sistema mecânico mostrado no esboço abaixo.\n[FIGURA]\nUtilizando as grandezas que aparecem na figura, e considerando que o termo forçante f(t) é a entrada, e a posição da massa x(t) é a saída, a função de transferência do sistema mecânico G(s)=x(s)/F(s) é igual a",
+      "alternativas": {
+        "A": "G(s) = 1/(bs² + ms + k)",
+        "B": "G(s) = 1/(ks² + ms + b)",
+        "C": "G(s) = 1/(ms² + ks + b)",
+        "D": "G(s) = 1/(bs² + ks + m)",
+        "E": "G(s) = 1/(ms² + bs + k)"
+      }
+    },
+    {
+      "numero": 69,
+      "texto": "O circuito ilustrado abaixo é um elemento de um sistema controlador de automação.\n[FIGURA]\nOs módulos das intensidades de corrente que percorrem os resistores R1, R2 e R3 (em μA) e R4 (em A) são, respectivamente,",
+      "alternativas": {
+        "A": "30, 30, 30 e 3,0 x 10⁻³",
+        "B": "30, 30, 0 e 3,3 x 10⁻³",
+        "C": "30, 30, 0 e 3,0 x 10⁻³",
+        "D": "60, 60, 60 e 3,0 x 10⁻³",
+        "E": "60, 60, 60 e 3,3 x 10⁻³"
+      }
+    },
+    {
+      "numero": 70,
+      "texto": "Atualmente todos os programas desenvolvidos para CLPs são elaborados a partir de linguagens de programação padronizadas.\nObserve as afirmações a seguir.\nI - Tais padronizações envolveram o desenvolvimento de normas visando atender os conhecimentos de: comandos elétricos, diagramas lógicos e representação matemática;\nII - Tais padronizações envolveram a criação das normas ICE 1131-3 e IEC 5410 com o intuito de criar uma linguagem de programação padrão, que posteriormente fundiram-se para formar a atual IEC 61131-3\nIII - Tais padronizações envolveram o surgimento de representações contempladas pela IEC 61131-3 como: ladder, blocos de função e lista de instrução.\nPodemos afirmar que dentre elas é(são) correta(s):",
+      "alternativas": {
+        "A": "apenas I.",
+        "B": "apenas I e II.",
+        "C": "apenas I e III.",
+        "D": "apenas II e III.",
+        "E": "I, II e III."
+      }
+    }
+  ]
+}
